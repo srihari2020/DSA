@@ -1,0 +1,16 @@
+{
+  "atcoder": {
+    "solved": 1,
+    "easy": 0,
+    "medium": 0,
+    "hard": 0,
+    "unknown": 0,
+    "shas": {
+      "abc480:abc480_b": {
+        "category": "unrated",
+        "language": "C++23 (GCC 15.2.0)",
+        "submissionId": "81544351"
+      }
+    }
+  }
+}
