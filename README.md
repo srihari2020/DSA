@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/srihari2020/DSA/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/srihari2020/DSA/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/srihari2020/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0179-largest-number](https://github.com/srihari2020/DSA/tree/master/0179-largest-number) |
 | [0189-rotate-array](https://github.com/srihari2020/DSA/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/srihari2020/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/srihari2020/DSA/tree/master/1431-kids-with-the-greatest-number-of-candies) |
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/srihari2020/DSA/tree/master/0075-sort-colors) |
+| [0179-largest-number](https://github.com/srihari2020/DSA/tree/master/0179-largest-number) |
 ## Quicksort
 |  |
 | ------- |
@@ -86,4 +88,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/srihari2020/DSA/tree/master/0074-search-a-2d-matrix) |
+## String
+|  |
+| ------- |
+| [0179-largest-number](https://github.com/srihari2020/DSA/tree/master/0179-largest-number) |
+## Greedy
+|  |
+| ------- |
+| [0179-largest-number](https://github.com/srihari2020/DSA/tree/master/0179-largest-number) |
 <!---LeetCode Topics End-->
