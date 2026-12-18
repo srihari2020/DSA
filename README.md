@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/srihari2020/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/srihari2020/DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/srihari2020/DSA/tree/master/0347-top-k-frequent-elements) |
+| [0525-contiguous-array](https://github.com/srihari2020/DSA/tree/master/0525-contiguous-array) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/srihari2020/DSA/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 ## Dynamic Programming
 |  |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/srihari2020/DSA/tree/master/0209-minimum-size-subarray-sum) |
+| [0525-contiguous-array](https://github.com/srihari2020/DSA/tree/master/0525-contiguous-array) |
 ## Tree
 |  |
 | ------- |
@@ -120,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/srihari2020/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0347-top-k-frequent-elements](https://github.com/srihari2020/DSA/tree/master/0347-top-k-frequent-elements) |
+| [0525-contiguous-array](https://github.com/srihari2020/DSA/tree/master/0525-contiguous-array) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
