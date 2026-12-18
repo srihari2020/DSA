@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/srihari2020/DSA/tree/master/LeetCode/0007-reverse-integer) |
 | [0048-rotate-image](https://github.com/srihari2020/DSA/tree/master/LeetCode/0048-rotate-image) |
 | [0050-powx-n](https://github.com/srihari2020/DSA/tree/master/LeetCode/0050-powx-n) |
+| [0365-water-and-jug-problem](https://github.com/srihari2020/DSA/tree/master/LeetCode/0365-water-and-jug-problem) |
 | [0523-continuous-subarray-sum](https://github.com/srihari2020/DSA/tree/master/LeetCode/0523-continuous-subarray-sum) |
 ## Two Pointers
 |  |
@@ -112,4 +113,28 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [4467-count-valid-substrings-i](https://github.com/srihari2020/DSA/tree/master/LeetCode/4467-count-valid-substrings-i) |
 | [4468-count-valid-substrings-ii](https://github.com/srihari2020/DSA/tree/master/LeetCode/4468-count-valid-substrings-ii) |
+## Depth-First Search
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/srihari2020/DSA/tree/master/LeetCode/0365-water-and-jug-problem) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/srihari2020/DSA/tree/master/LeetCode/0365-water-and-jug-problem) |
+## Bézout's Lemma
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/srihari2020/DSA/tree/master/LeetCode/0365-water-and-jug-problem) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/srihari2020/DSA/tree/master/LeetCode/0365-water-and-jug-problem) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/srihari2020/DSA/tree/master/LeetCode/0365-water-and-jug-problem) |
+## Extended Euclidean Algorithm
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/srihari2020/DSA/tree/master/LeetCode/0365-water-and-jug-problem) |
 <!---LeetCode Topics End-->
