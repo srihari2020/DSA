@@ -20,17 +20,26 @@
         "tier": "Beginner Level"
       },
       "RHYDOOR - RHYDOOR": {
+        "category": "star1",
+        "date": "2026-12-18T06:40:51.251Z",
         "difficulty": "Beginner",
+        "displayText": "Beginner",
         "rating": null,
         "stars": "1★",
-        "tier": "1★ Beginner Level",
+        "tier": "1★ Beginner Level"
+      },
+      "Programming - Alarmmm": {
+        "difficulty": "1",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level",
         "category": "star1",
-        "displayText": "Beginner",
-        "date": "2026-12-18T06:40:51.251Z"
+        "displayText": "1 (Beginner)",
+        "date": "2026-12-18T06:42:42.567Z"
       }
     },
-    "solved": 3,
-    "star1": 3,
+    "solved": 4,
+    "star1": 4,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
