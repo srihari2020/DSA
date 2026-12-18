@@ -73,6 +73,15 @@
         "stars": "0★",
         "tier": "Beginner Level"
       },
+      "Programming - Power Badges": {
+        "category": "star1",
+        "date": "2026-12-18T06:46:26.004Z",
+        "difficulty": "1",
+        "displayText": "1 (Beginner)",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level"
+      },
       "Programming - ScoreBoard": {
         "category": "star1",
         "date": "2026-12-18T06:45:33.645Z",
@@ -91,18 +100,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "Programming - Power Badges": {
-        "difficulty": "1",
-        "rating": 1,
-        "stars": "0★",
+      "EQBEND - EQBEND": {
+        "difficulty": "Difficulty:1058",
+        "rating": null,
+        "stars": "1★",
         "tier": "Beginner Level",
         "category": "star1",
-        "displayText": "1 (Beginner)",
-        "date": "2026-12-18T06:46:26.004Z"
+        "displayText": "Difficulty:1058",
+        "date": "2026-12-18T12:50:52.776Z"
       }
     },
-    "solved": 11,
-    "star1": 11,
+    "solved": 12,
+    "star1": 12,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
