@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/srihari2020/DSA/tree/master/LeetCode/0011-container-with-most-water) |
 | [0048-rotate-image](https://github.com/srihari2020/DSA/tree/master/LeetCode/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/srihari2020/DSA/tree/master/LeetCode/0049-group-anagrams) |
+| [0078-subsets](https://github.com/srihari2020/DSA/tree/master/LeetCode/0078-subsets) |
 | [0128-longest-consecutive-sequence](https://github.com/srihari2020/DSA/tree/master/LeetCode/0128-longest-consecutive-sequence) |
 | [0523-continuous-subarray-sum](https://github.com/srihari2020/DSA/tree/master/LeetCode/0523-continuous-subarray-sum) |
 | [0739-daily-temperatures](https://github.com/srihari2020/DSA/tree/master/LeetCode/0739-daily-temperatures) |
@@ -92,4 +93,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2237-longest-palindrome-by-concatenating-two-letter-words](https://github.com/srihari2020/DSA/tree/master/LeetCode/2237-longest-palindrome-by-concatenating-two-letter-words) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/srihari2020/DSA/tree/master/LeetCode/0078-subsets) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0078-subsets](https://github.com/srihari2020/DSA/tree/master/LeetCode/0078-subsets) |
 <!---LeetCode Topics End-->
