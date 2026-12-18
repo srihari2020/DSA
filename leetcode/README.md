@@ -21,11 +21,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/srihari2020/DSA/tree/master/LeetCode/0128-longest-consecutive-sequence) |
 | [0523-continuous-subarray-sum](https://github.com/srihari2020/DSA/tree/master/LeetCode/0523-continuous-subarray-sum) |
 | [2237-longest-palindrome-by-concatenating-two-letter-words](https://github.com/srihari2020/DSA/tree/master/LeetCode/2237-longest-palindrome-by-concatenating-two-letter-words) |
+| [4468-count-valid-substrings-ii](https://github.com/srihari2020/DSA/tree/master/LeetCode/4468-count-valid-substrings-ii) |
 ## String
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/srihari2020/DSA/tree/master/LeetCode/0049-group-anagrams) |
 | [2237-longest-palindrome-by-concatenating-two-letter-words](https://github.com/srihari2020/DSA/tree/master/LeetCode/2237-longest-palindrome-by-concatenating-two-letter-words) |
+| [4468-count-valid-substrings-ii](https://github.com/srihari2020/DSA/tree/master/LeetCode/4468-count-valid-substrings-ii) |
 ## Sorting
 |  |
 | ------- |
@@ -103,4 +105,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/srihari2020/DSA/tree/master/LeetCode/0078-subsets) |
+## Enumeration
+|  |
+| ------- |
+| [4468-count-valid-substrings-ii](https://github.com/srihari2020/DSA/tree/master/LeetCode/4468-count-valid-substrings-ii) |
 <!---LeetCode Topics End-->
