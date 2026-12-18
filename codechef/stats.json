@@ -1,20 +1,29 @@
 {
   "codechef": {
-    "solved": 1,
-    "star1": 1,
-    "star2_3": 0,
-    "star4_5": 0,
-    "star6_7": 0,
     "shas": {
       "Programming - Odd Password": {
+        "category": "star1",
+        "date": "2026-12-18T06:39:45.510Z",
         "difficulty": "1",
+        "displayText": "1 (Beginner)",
         "rating": 1,
         "stars": "0★",
-        "tier": "Beginner Level",
+        "tier": "Beginner Level"
+      },
+      "ODDPWD - Others' Submissions": {
+        "difficulty": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level",
         "category": "star1",
-        "displayText": "1 (Beginner)",
-        "date": "2026-12-18T06:39:45.510Z"
+        "displayText": "Beginner",
+        "date": "2026-12-18T06:40:40.188Z"
       }
-    }
+    },
+    "solved": 2,
+    "star1": 2,
+    "star2_3": 0,
+    "star4_5": 0,
+    "star6_7": 0
   }
 }
