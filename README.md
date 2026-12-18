@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/srihari2020/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/srihari2020/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/srihari2020/DSA/tree/master/0124-binary-tree-maximum-path-sum) |
 ## Math
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/srihari2020/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0075-sort-colors](https://github.com/srihari2020/DSA/tree/master/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/srihari2020/DSA/tree/master/0189-rotate-array) |
 ## Sorting
@@ -91,9 +93,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/srihari2020/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0179-largest-number](https://github.com/srihari2020/DSA/tree/master/0179-largest-number) |
 ## Greedy
 |  |
 | ------- |
 | [0179-largest-number](https://github.com/srihari2020/DSA/tree/master/0179-largest-number) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/srihari2020/DSA/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
