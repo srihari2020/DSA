@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/srihari2020/DSA/tree/master/LeetCode/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/srihari2020/DSA/tree/master/LeetCode/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/srihari2020/DSA/tree/master/LeetCode/0238-product-of-array-except-self) |
+| [0496-next-greater-element-i](https://github.com/srihari2020/DSA/tree/master/LeetCode/0496-next-greater-element-i) |
 | [0523-continuous-subarray-sum](https://github.com/srihari2020/DSA/tree/master/LeetCode/0523-continuous-subarray-sum) |
 | [0735-asteroid-collision](https://github.com/srihari2020/DSA/tree/master/LeetCode/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/srihari2020/DSA/tree/master/LeetCode/0739-daily-temperatures) |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0049-group-anagrams](https://github.com/srihari2020/DSA/tree/master/LeetCode/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/srihari2020/DSA/tree/master/LeetCode/0128-longest-consecutive-sequence) |
+| [0496-next-greater-element-i](https://github.com/srihari2020/DSA/tree/master/LeetCode/0496-next-greater-element-i) |
 | [0523-continuous-subarray-sum](https://github.com/srihari2020/DSA/tree/master/LeetCode/0523-continuous-subarray-sum) |
 | [2237-longest-palindrome-by-concatenating-two-letter-words](https://github.com/srihari2020/DSA/tree/master/LeetCode/2237-longest-palindrome-by-concatenating-two-letter-words) |
 | [4468-count-valid-substrings-ii](https://github.com/srihari2020/DSA/tree/master/LeetCode/4468-count-valid-substrings-ii) |
@@ -47,11 +49,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0496-next-greater-element-i](https://github.com/srihari2020/DSA/tree/master/LeetCode/0496-next-greater-element-i) |
 | [0735-asteroid-collision](https://github.com/srihari2020/DSA/tree/master/LeetCode/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/srihari2020/DSA/tree/master/LeetCode/0739-daily-temperatures) |
 ## Monotonic Stack
 |  |
 | ------- |
+| [0496-next-greater-element-i](https://github.com/srihari2020/DSA/tree/master/LeetCode/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/srihari2020/DSA/tree/master/LeetCode/0739-daily-temperatures) |
 ## Math
 |  |
