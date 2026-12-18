@@ -8,12 +8,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/srihari2020/DSA/tree/master/LeetCode/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/srihari2020/DSA/tree/master/LeetCode/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/srihari2020/DSA/tree/master/LeetCode/0128-longest-consecutive-sequence) |
+| [0523-continuous-subarray-sum](https://github.com/srihari2020/DSA/tree/master/LeetCode/0523-continuous-subarray-sum) |
 | [0739-daily-temperatures](https://github.com/srihari2020/DSA/tree/master/LeetCode/0739-daily-temperatures) |
 ## Hash Table
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/srihari2020/DSA/tree/master/LeetCode/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/srihari2020/DSA/tree/master/LeetCode/0128-longest-consecutive-sequence) |
+| [0523-continuous-subarray-sum](https://github.com/srihari2020/DSA/tree/master/LeetCode/0523-continuous-subarray-sum) |
 ## String
 |  |
 | ------- |
@@ -39,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/srihari2020/DSA/tree/master/LeetCode/0007-reverse-integer) |
 | [0048-rotate-image](https://github.com/srihari2020/DSA/tree/master/LeetCode/0048-rotate-image) |
+| [0523-continuous-subarray-sum](https://github.com/srihari2020/DSA/tree/master/LeetCode/0523-continuous-subarray-sum) |
 ## Two Pointers
 |  |
 | ------- |
@@ -51,4 +54,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/srihari2020/DSA/tree/master/LeetCode/0048-rotate-image) |
+## Prefix Sum
+|  |
+| ------- |
+| [0523-continuous-subarray-sum](https://github.com/srihari2020/DSA/tree/master/LeetCode/0523-continuous-subarray-sum) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0523-continuous-subarray-sum](https://github.com/srihari2020/DSA/tree/master/LeetCode/0523-continuous-subarray-sum) |
 <!---LeetCode Topics End-->
