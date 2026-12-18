@@ -19,6 +19,15 @@
         "stars": "0★",
         "tier": "Beginner Level"
       },
+      "Programming - Largest and Second Largest": {
+        "category": "star1",
+        "date": "2026-12-18T06:43:07.246Z",
+        "difficulty": "1",
+        "displayText": "1 (Beginner)",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level"
+      },
       "Programming - Odd Password": {
         "category": "star1",
         "date": "2026-12-18T06:39:45.510Z",
@@ -37,18 +46,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "Programming - Largest and Second Largest": {
+      "Programming - Find maximum in an Array": {
         "difficulty": "1",
         "rating": 1,
         "stars": "0★",
         "tier": "Beginner Level",
         "category": "star1",
         "displayText": "1 (Beginner)",
-        "date": "2026-12-18T06:43:07.246Z"
+        "date": "2026-12-18T06:43:41.533Z"
       }
     },
-    "solved": 5,
-    "star1": 5,
+    "solved": 6,
+    "star1": 6,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
