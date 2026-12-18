@@ -19,6 +19,15 @@
         "stars": "0★",
         "tier": "Beginner Level"
       },
+      "Programming - Find maximum in an Array": {
+        "category": "star1",
+        "date": "2026-12-18T06:43:41.533Z",
+        "difficulty": "1",
+        "displayText": "1 (Beginner)",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level"
+      },
       "Programming - Largest and Second Largest": {
         "category": "star1",
         "date": "2026-12-18T06:43:07.246Z",
@@ -46,18 +55,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "Programming - Find maximum in an Array": {
-        "difficulty": "1",
-        "rating": 1,
-        "stars": "0★",
-        "tier": "Beginner Level",
+      "COONO - COONO": {
+        "difficulty": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level",
         "category": "star1",
-        "displayText": "1 (Beginner)",
-        "date": "2026-12-18T06:43:41.533Z"
+        "displayText": "Beginner",
+        "date": "2026-12-18T06:45:28.745Z"
       }
     },
-    "solved": 6,
-    "star1": 6,
+    "solved": 7,
+    "star1": 7,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
