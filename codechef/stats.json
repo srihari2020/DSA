@@ -1,6 +1,15 @@
 {
   "codechef": {
     "shas": {
+      "AFLMON - AFLMON": {
+        "category": "star1",
+        "date": "2026-12-18T06:46:20.990Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "CHOCOMOCO - CHOCOMOCO": {
         "category": "star1",
         "date": "2026-12-18T06:45:57.298Z",
@@ -82,18 +91,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "AFLMON - AFLMON": {
-        "difficulty": "Beginner",
-        "rating": null,
-        "stars": "1★",
-        "tier": "1★ Beginner Level",
+      "Programming - Power Badges": {
+        "difficulty": "1",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level",
         "category": "star1",
-        "displayText": "Beginner",
-        "date": "2026-12-18T06:46:20.990Z"
+        "displayText": "1 (Beginner)",
+        "date": "2026-12-18T06:46:26.004Z"
       }
     },
-    "solved": 10,
-    "star1": 10,
+    "solved": 11,
+    "star1": 11,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
