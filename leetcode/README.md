@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0049-group-anagrams](https://github.com/srihari2020/DSA/tree/master/LeetCode/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/srihari2020/DSA/tree/master/LeetCode/0128-longest-consecutive-sequence) |
+| [0739-daily-temperatures](https://github.com/srihari2020/DSA/tree/master/LeetCode/0739-daily-temperatures) |
 ## Hash Table
 |  |
 | ------- |
@@ -23,4 +24,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/srihari2020/DSA/tree/master/LeetCode/0128-longest-consecutive-sequence) |
+## Stack
+|  |
+| ------- |
+| [0739-daily-temperatures](https://github.com/srihari2020/DSA/tree/master/LeetCode/0739-daily-temperatures) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0739-daily-temperatures](https://github.com/srihari2020/DSA/tree/master/LeetCode/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
