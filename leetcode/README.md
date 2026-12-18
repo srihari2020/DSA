@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/srihari2020/DSA/tree/master/LeetCode/0007-reverse-integer) |
 | [0048-rotate-image](https://github.com/srihari2020/DSA/tree/master/LeetCode/0048-rotate-image) |
+| [0050-powx-n](https://github.com/srihari2020/DSA/tree/master/LeetCode/0050-powx-n) |
 | [0523-continuous-subarray-sum](https://github.com/srihari2020/DSA/tree/master/LeetCode/0523-continuous-subarray-sum) |
 ## Two Pointers
 |  |
@@ -62,4 +63,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0523-continuous-subarray-sum](https://github.com/srihari2020/DSA/tree/master/LeetCode/0523-continuous-subarray-sum) |
+## Recursion
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/srihari2020/DSA/tree/master/LeetCode/0050-powx-n) |
 <!---LeetCode Topics End-->
