@@ -17,12 +17,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/srihari2020/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0525-contiguous-array](https://github.com/srihari2020/DSA/tree/master/0525-contiguous-array) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/srihari2020/DSA/tree/master/1431-kids-with-the-greatest-number-of-candies) |
+| [1749-maximum-absolute-sum-of-any-subarray](https://github.com/srihari2020/DSA/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/srihari2020/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/srihari2020/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/srihari2020/DSA/tree/master/0124-binary-tree-maximum-path-sum) |
+| [1749-maximum-absolute-sum-of-any-subarray](https://github.com/srihari2020/DSA/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 ## Math
 |  |
 | ------- |
