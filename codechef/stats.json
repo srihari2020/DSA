@@ -1,6 +1,15 @@
 {
   "codechef": {
     "shas": {
+      "ODDPWD - Others' Submissions": {
+        "category": "star1",
+        "date": "2026-12-18T06:40:40.188Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "Programming - Odd Password": {
         "category": "star1",
         "date": "2026-12-18T06:39:45.510Z",
@@ -10,18 +19,18 @@
         "stars": "0★",
         "tier": "Beginner Level"
       },
-      "ODDPWD - Others' Submissions": {
+      "RHYDOOR - RHYDOOR": {
         "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
         "tier": "1★ Beginner Level",
         "category": "star1",
         "displayText": "Beginner",
-        "date": "2026-12-18T06:40:40.188Z"
+        "date": "2026-12-18T06:40:51.251Z"
       }
     },
-    "solved": 2,
-    "star1": 2,
+    "solved": 3,
+    "star1": 3,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
