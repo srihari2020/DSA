@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/srihari2020/DSA/tree/master/LeetCode/0128-longest-consecutive-sequence) |
 | [0238-product-of-array-except-self](https://github.com/srihari2020/DSA/tree/master/LeetCode/0238-product-of-array-except-self) |
 | [0523-continuous-subarray-sum](https://github.com/srihari2020/DSA/tree/master/LeetCode/0523-continuous-subarray-sum) |
+| [0735-asteroid-collision](https://github.com/srihari2020/DSA/tree/master/LeetCode/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/srihari2020/DSA/tree/master/LeetCode/0739-daily-temperatures) |
 | [0954-maximum-sum-circular-subarray](https://github.com/srihari2020/DSA/tree/master/LeetCode/0954-maximum-sum-circular-subarray) |
 | [2237-longest-palindrome-by-concatenating-two-letter-words](https://github.com/srihari2020/DSA/tree/master/LeetCode/2237-longest-palindrome-by-concatenating-two-letter-words) |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0735-asteroid-collision](https://github.com/srihari2020/DSA/tree/master/LeetCode/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/srihari2020/DSA/tree/master/LeetCode/0739-daily-temperatures) |
 ## Monotonic Stack
 |  |
@@ -140,4 +142,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0365-water-and-jug-problem](https://github.com/srihari2020/DSA/tree/master/LeetCode/0365-water-and-jug-problem) |
+## Simulation
+|  |
+| ------- |
+| [0735-asteroid-collision](https://github.com/srihari2020/DSA/tree/master/LeetCode/0735-asteroid-collision) |
 <!---LeetCode Topics End-->
