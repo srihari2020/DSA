@@ -1,6 +1,15 @@
 {
   "codechef": {
     "shas": {
+      "CHOCOMOCO - CHOCOMOCO": {
+        "category": "star1",
+        "date": "2026-12-18T06:45:57.298Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "COONO - COONO": {
         "category": "star1",
         "date": "2026-12-18T06:45:28.745Z",
@@ -73,18 +82,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "CHOCOMOCO - CHOCOMOCO": {
+      "AFLMON - AFLMON": {
         "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
         "tier": "1★ Beginner Level",
         "category": "star1",
         "displayText": "Beginner",
-        "date": "2026-12-18T06:45:57.298Z"
+        "date": "2026-12-18T06:46:20.990Z"
       }
     },
-    "solved": 9,
-    "star1": 9,
+    "solved": 10,
+    "star1": 10,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
