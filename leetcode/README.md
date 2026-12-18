@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/srihari2020/DSA/tree/master/LeetCode/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/srihari2020/DSA/tree/master/LeetCode/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/srihari2020/DSA/tree/master/LeetCode/0053-maximum-subarray) |
+| [0075-sort-colors](https://github.com/srihari2020/DSA/tree/master/LeetCode/0075-sort-colors) |
 | [0078-subsets](https://github.com/srihari2020/DSA/tree/master/LeetCode/0078-subsets) |
 | [0128-longest-consecutive-sequence](https://github.com/srihari2020/DSA/tree/master/LeetCode/0128-longest-consecutive-sequence) |
 | [0189-rotate-array](https://github.com/srihari2020/DSA/tree/master/LeetCode/0189-rotate-array) |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/srihari2020/DSA/tree/master/LeetCode/0049-group-anagrams) |
+| [0075-sort-colors](https://github.com/srihari2020/DSA/tree/master/LeetCode/0075-sort-colors) |
 ## Union-Find
 |  |
 | ------- |
@@ -63,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/srihari2020/DSA/tree/master/LeetCode/0011-container-with-most-water) |
+| [0075-sort-colors](https://github.com/srihari2020/DSA/tree/master/LeetCode/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/srihari2020/DSA/tree/master/LeetCode/0189-rotate-array) |
 ## Greedy
 |  |
@@ -149,4 +152,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0735-asteroid-collision](https://github.com/srihari2020/DSA/tree/master/LeetCode/0735-asteroid-collision) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/srihari2020/DSA/tree/master/LeetCode/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/srihari2020/DSA/tree/master/LeetCode/0075-sort-colors) |
 <!---LeetCode Topics End-->
