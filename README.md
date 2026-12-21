@@ -1,3 +1,16 @@
+# DSA & Competitive Programming
+
+A personal collection of Data Structures, Algorithms, and Competitive Programming solutions.
+
+## Platforms
+| Platform | Folder | Profile |
+| :--- | :--- | :--- |
+| **LeetCode** | [leetcode/](https://github.com/srihari2020/DSA/tree/main/leetcode) | [LeetCode](https://leetcode.com/u/s8Tc9Y6GK8/) |
+| **CodeChef** | [codechef/](https://github.com/srihari2020/DSA/tree/main/codechef) | [CodeChef](https://www.codechef.com/users/srihari_067) |
+| **AtCoder** | [atcoder/](https://github.com/srihari2020/DSA/tree/main/atcoder) | — |
+
+---
+
 A collection of LeetCode questions to ace the coding interview! - Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 <!---LeetCode Topics Start-->
 # LeetCode Topics
