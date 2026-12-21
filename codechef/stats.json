@@ -28,6 +28,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "EQBEND - EQBEND": {
+        "category": "star1",
+        "date": "2026-12-18T12:50:52.776Z",
+        "difficulty": "Difficulty:1058",
+        "displayText": "Difficulty:1058",
+        "rating": null,
+        "stars": "1★",
+        "tier": "Beginner Level"
+      },
       "ODDPWD - Others' Submissions": {
         "category": "star1",
         "date": "2026-12-18T06:40:40.188Z",
@@ -100,18 +109,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "EQBEND - EQBEND": {
-        "difficulty": "Difficulty:1058",
+      "DISRUN - DISRUN": {
+        "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
-        "tier": "Beginner Level",
+        "tier": "1★ Beginner Level",
         "category": "star1",
-        "displayText": "Difficulty:1058",
-        "date": "2026-12-18T12:50:52.776Z"
+        "displayText": "Beginner",
+        "date": "2026-12-21T13:53:05.839Z"
       }
     },
-    "solved": 12,
-    "star1": 12,
+    "solved": 13,
+    "star1": 13,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
