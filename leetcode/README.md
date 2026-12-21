@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/srihari2020/DSA/tree/master/LeetCode/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/srihari2020/DSA/tree/master/LeetCode/0049-group-anagrams) |
 | [2237-longest-palindrome-by-concatenating-two-letter-words](https://github.com/srihari2020/DSA/tree/master/LeetCode/2237-longest-palindrome-by-concatenating-two-letter-words) |
 | [4432-find-mismatched-segments-between-two-strings](https://github.com/srihari2020/DSA/tree/master/LeetCode/4432-find-mismatched-segments-between-two-strings) |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/srihari2020/DSA/tree/master/LeetCode/0020-valid-parentheses) |
 | [0496-next-greater-element-i](https://github.com/srihari2020/DSA/tree/master/LeetCode/0496-next-greater-element-i) |
 | [0735-asteroid-collision](https://github.com/srihari2020/DSA/tree/master/LeetCode/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/srihari2020/DSA/tree/master/LeetCode/0739-daily-temperatures) |
@@ -174,4 +176,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/srihari2020/DSA/tree/master/LeetCode/0209-minimum-size-subarray-sum) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/srihari2020/DSA/tree/master/LeetCode/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
