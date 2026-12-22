@@ -1,15 +1,19 @@
 {
   "codeforces": {
-    "solved": 1,
-    "newbie": 1,
-    "specialist": 0,
     "expert": 0,
     "master": 0,
+    "newbie": 2,
     "shas": {
       "1325_A - EhAb AnD gCd": {
-        "rating": 800,
+        "category": "newbie",
+        "rating": 800
+      },
+      "2304_A - Tired Knights": {
+        "rating": "Unrated",
         "category": "newbie"
       }
-    }
+    },
+    "solved": 2,
+    "specialist": 0
   }
 }
