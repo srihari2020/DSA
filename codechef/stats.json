@@ -10,6 +10,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "BROKENKEYS - BROKENKEYS": {
+        "category": "star1",
+        "date": "2026-12-23T15:49:44.271Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "CHOCOMOCO - CHOCOMOCO": {
         "category": "star1",
         "date": "2026-12-18T06:45:57.298Z",
@@ -172,18 +181,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "BROKENKEYS - BROKENKEYS": {
+      "ERASEBLOCKS - ERASEBLOCKS": {
         "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
         "tier": "1★ Beginner Level",
         "category": "star1",
         "displayText": "Beginner",
-        "date": "2026-12-23T15:49:44.271Z"
+        "date": "2026-12-23T16:14:02.869Z"
       }
     },
-    "solved": 20,
-    "star1": 20,
+    "solved": 21,
+    "star1": 21,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
