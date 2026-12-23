@@ -136,6 +136,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "TWOCOUPONS - TWOCOUPONS": {
+        "category": "star1",
+        "date": "2026-12-23T15:16:27.324Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "VOWUN - VOWUN": {
         "category": "star1",
         "date": "2026-12-21T13:58:56.644Z",
@@ -145,18 +154,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "TWOCOUPONS - TWOCOUPONS": {
+      "SHOOTSTREAK - SHOOTSTREAK": {
         "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
         "tier": "1★ Beginner Level",
         "category": "star1",
         "displayText": "Beginner",
-        "date": "2026-12-23T15:16:27.324Z"
+        "date": "2026-12-23T15:19:07.167Z"
       }
     },
-    "solved": 17,
-    "star1": 17,
+    "solved": 18,
+    "star1": 18,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
