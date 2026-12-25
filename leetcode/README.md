@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0735-asteroid-collision](https://github.com/srihari2020/DSA/tree/master/LeetCode/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/srihari2020/DSA/tree/master/LeetCode/0739-daily-temperatures) |
 | [0954-maximum-sum-circular-subarray](https://github.com/srihari2020/DSA/tree/master/LeetCode/0954-maximum-sum-circular-subarray) |
+| [1137-height-checker](https://github.com/srihari2020/DSA/tree/master/LeetCode/1137-height-checker) |
 | [2237-longest-palindrome-by-concatenating-two-letter-words](https://github.com/srihari2020/DSA/tree/master/LeetCode/2237-longest-palindrome-by-concatenating-two-letter-words) |
 ## Hash Table
 |  |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/srihari2020/DSA/tree/master/LeetCode/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/srihari2020/DSA/tree/master/LeetCode/0075-sort-colors) |
 | [0229-majority-element-ii](https://github.com/srihari2020/DSA/tree/master/LeetCode/0229-majority-element-ii) |
+| [1137-height-checker](https://github.com/srihari2020/DSA/tree/master/LeetCode/1137-height-checker) |
 ## Union-Find
 |  |
 | ------- |
@@ -174,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/srihari2020/DSA/tree/master/LeetCode/0075-sort-colors) |
+| [1137-height-checker](https://github.com/srihari2020/DSA/tree/master/LeetCode/1137-height-checker) |
 ## Binary Search
 |  |
 | ------- |
@@ -190,4 +193,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/srihari2020/DSA/tree/master/LeetCode/0229-majority-element-ii) |
+## Counting Sort
+|  |
+| ------- |
+| [1137-height-checker](https://github.com/srihari2020/DSA/tree/master/LeetCode/1137-height-checker) |
 <!---LeetCode Topics End-->
