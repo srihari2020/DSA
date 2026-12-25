@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/srihari2020/DSA/tree/master/LeetCode/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/srihari2020/DSA/tree/master/LeetCode/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/srihari2020/DSA/tree/master/LeetCode/0053-maximum-subarray) |
+| [0066-plus-one](https://github.com/srihari2020/DSA/tree/master/LeetCode/0066-plus-one) |
 | [0075-sort-colors](https://github.com/srihari2020/DSA/tree/master/LeetCode/0075-sort-colors) |
 | [0078-subsets](https://github.com/srihari2020/DSA/tree/master/LeetCode/0078-subsets) |
 | [0128-longest-consecutive-sequence](https://github.com/srihari2020/DSA/tree/master/LeetCode/0128-longest-consecutive-sequence) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/srihari2020/DSA/tree/master/LeetCode/0007-reverse-integer) |
 | [0048-rotate-image](https://github.com/srihari2020/DSA/tree/master/LeetCode/0048-rotate-image) |
 | [0050-powx-n](https://github.com/srihari2020/DSA/tree/master/LeetCode/0050-powx-n) |
+| [0066-plus-one](https://github.com/srihari2020/DSA/tree/master/LeetCode/0066-plus-one) |
 | [0189-rotate-array](https://github.com/srihari2020/DSA/tree/master/LeetCode/0189-rotate-array) |
 | [0365-water-and-jug-problem](https://github.com/srihari2020/DSA/tree/master/LeetCode/0365-water-and-jug-problem) |
 | [0523-continuous-subarray-sum](https://github.com/srihari2020/DSA/tree/master/LeetCode/0523-continuous-subarray-sum) |
