@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0954-maximum-sum-circular-subarray](https://github.com/srihari2020/DSA/tree/master/LeetCode/0954-maximum-sum-circular-subarray) |
 | [1137-height-checker](https://github.com/srihari2020/DSA/tree/master/LeetCode/1137-height-checker) |
 | [2237-longest-palindrome-by-concatenating-two-letter-words](https://github.com/srihari2020/DSA/tree/master/LeetCode/2237-longest-palindrome-by-concatenating-two-letter-words) |
+| [4212-toggle-light-bulbs](https://github.com/srihari2020/DSA/tree/master/LeetCode/4212-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/srihari2020/DSA/tree/master/LeetCode/0496-next-greater-element-i) |
 | [0523-continuous-subarray-sum](https://github.com/srihari2020/DSA/tree/master/LeetCode/0523-continuous-subarray-sum) |
 | [2237-longest-palindrome-by-concatenating-two-letter-words](https://github.com/srihari2020/DSA/tree/master/LeetCode/2237-longest-palindrome-by-concatenating-two-letter-words) |
+| [4212-toggle-light-bulbs](https://github.com/srihari2020/DSA/tree/master/LeetCode/4212-toggle-light-bulbs) |
 | [4468-count-valid-substrings-ii](https://github.com/srihari2020/DSA/tree/master/LeetCode/4468-count-valid-substrings-ii) |
 ## String
 |  |
@@ -49,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/srihari2020/DSA/tree/master/LeetCode/0075-sort-colors) |
 | [0229-majority-element-ii](https://github.com/srihari2020/DSA/tree/master/LeetCode/0229-majority-element-ii) |
 | [1137-height-checker](https://github.com/srihari2020/DSA/tree/master/LeetCode/1137-height-checker) |
+| [4212-toggle-light-bulbs](https://github.com/srihari2020/DSA/tree/master/LeetCode/4212-toggle-light-bulbs) |
 ## Union-Find
 |  |
 | ------- |
@@ -168,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0735-asteroid-collision](https://github.com/srihari2020/DSA/tree/master/LeetCode/0735-asteroid-collision) |
+| [4212-toggle-light-bulbs](https://github.com/srihari2020/DSA/tree/master/LeetCode/4212-toggle-light-bulbs) |
 ## Quicksort
 |  |
 | ------- |
