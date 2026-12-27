@@ -190,6 +190,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "HOSTLAMPS - HOSTLAMPS": {
+        "category": "star1",
+        "date": "2026-12-27T10:29:46.462Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "KPITMISCHIEF - KPITMISCHIEF": {
         "category": "star1",
         "date": "2026-12-27T10:20:17.803Z",
@@ -622,18 +631,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "HOSTLAMPS - HOSTLAMPS": {
-        "difficulty": "Beginner",
-        "rating": null,
-        "stars": "1★",
-        "tier": "1★ Beginner Level",
+      "Programming - Hostel Lamps": {
+        "difficulty": "1",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level",
         "category": "star1",
-        "displayText": "Beginner",
-        "date": "2026-12-27T10:29:46.462Z"
+        "displayText": "1 (Beginner)",
+        "date": "2026-12-27T10:29:50.177Z"
       }
     },
-    "solved": 70,
-    "star1": 70,
+    "solved": 71,
+    "star1": 71,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
