@@ -64,6 +64,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "DBLDROP - DBLDROP": {
+        "category": "star1",
+        "date": "2026-12-27T10:26:40.898Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "DISRUN - DISRUN": {
         "category": "star1",
         "date": "2026-12-21T13:53:05.839Z",
@@ -505,18 +514,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "DBLDROP - DBLDROP": {
-        "difficulty": "Beginner",
-        "rating": null,
-        "stars": "1★",
-        "tier": "1★ Beginner Level",
+      "Programming - Double and Drop (Easy)": {
+        "difficulty": "1",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level",
         "category": "star1",
-        "displayText": "Beginner",
-        "date": "2026-12-27T10:26:40.898Z"
+        "displayText": "1 (Beginner)",
+        "date": "2026-12-27T10:26:45.257Z"
       }
     },
-    "solved": 57,
-    "star1": 57,
+    "solved": 58,
+    "star1": 58,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
