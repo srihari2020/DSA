@@ -604,6 +604,15 @@
         "stars": "0★",
         "tier": "Beginner Level"
       },
+      "Programming - Unique Ratings": {
+        "category": "star1",
+        "date": "2026-12-27T10:32:30.481Z",
+        "difficulty": "1",
+        "displayText": "1 (Beginner)",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level"
+      },
       "Programming - Word Guess": {
         "category": "star1",
         "date": "2026-12-27T10:22:17.957Z",
@@ -748,18 +757,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "Programming - Unique Ratings": {
-        "difficulty": "1",
-        "rating": 1,
-        "stars": "0★",
-        "tier": "Beginner Level",
+      "FIVESETS - FIVESETS": {
+        "difficulty": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level",
         "category": "star1",
-        "displayText": "1 (Beginner)",
-        "date": "2026-12-27T10:32:30.481Z"
+        "displayText": "Beginner",
+        "date": "2026-12-27T10:32:43.662Z"
       }
     },
-    "solved": 84,
-    "star1": 84,
+    "solved": 85,
+    "star1": 85,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
