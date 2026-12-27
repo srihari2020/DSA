@@ -289,6 +289,15 @@
         "stars": "0★",
         "tier": "Beginner Level"
       },
+      "Programming - Pawn Rush": {
+        "category": "star1",
+        "date": "2026-12-27T10:25:53.103Z",
+        "difficulty": "1",
+        "displayText": "1 (Beginner)",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level"
+      },
       "Programming - Power Badges": {
         "category": "star1",
         "date": "2026-12-18T06:46:26.004Z",
@@ -478,18 +487,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "Programming - Pawn Rush": {
-        "difficulty": "1",
-        "rating": 1,
-        "stars": "0★",
-        "tier": "Beginner Level",
+      "EXACTKMOVES - EXACTKMOVES": {
+        "difficulty": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level",
         "category": "star1",
-        "displayText": "1 (Beginner)",
-        "date": "2026-12-27T10:25:53.103Z"
+        "displayText": "Beginner",
+        "date": "2026-12-27T10:26:20.554Z"
       }
     },
-    "solved": 54,
-    "star1": 54,
+    "solved": 55,
+    "star1": 55,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
