@@ -244,6 +244,15 @@
         "stars": "0★",
         "tier": "Beginner Level"
       },
+      "Programming - Exactly K Moves": {
+        "category": "star1",
+        "date": "2026-12-27T10:26:25.299Z",
+        "difficulty": "1",
+        "displayText": "1 (Beginner)",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level"
+      },
       "Programming - Find maximum in an Array": {
         "category": "star1",
         "date": "2026-12-18T06:43:41.533Z",
@@ -496,18 +505,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "Programming - Exactly K Moves": {
-        "difficulty": "1",
-        "rating": 1,
-        "stars": "0★",
-        "tier": "Beginner Level",
+      "DBLDROP - DBLDROP": {
+        "difficulty": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level",
         "category": "star1",
-        "displayText": "1 (Beginner)",
-        "date": "2026-12-27T10:26:25.299Z"
+        "displayText": "Beginner",
+        "date": "2026-12-27T10:26:40.898Z"
       }
     },
-    "solved": 56,
-    "star1": 56,
+    "solved": 57,
+    "star1": 57,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
