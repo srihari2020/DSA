@@ -226,6 +226,15 @@
         "stars": "0★",
         "tier": "Beginner Level"
       },
+      "Programming - Gift Boxes": {
+        "category": "star1",
+        "date": "2026-12-27T10:22:00.441Z",
+        "difficulty": "1",
+        "displayText": "1 (Beginner)",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level"
+      },
       "Programming - Largest and Second Largest": {
         "category": "star1",
         "date": "2026-12-18T06:43:07.246Z",
@@ -370,18 +379,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "Programming - Gift Boxes": {
-        "difficulty": "1",
-        "rating": 1,
-        "stars": "0★",
-        "tier": "Beginner Level",
+      "WOGUE - WOGUE": {
+        "difficulty": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level",
         "category": "star1",
-        "displayText": "1 (Beginner)",
-        "date": "2026-12-27T10:22:00.441Z"
+        "displayText": "Beginner",
+        "date": "2026-12-27T10:22:13.753Z"
       }
     },
-    "solved": 42,
-    "star1": 42,
+    "solved": 43,
+    "star1": 43,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
