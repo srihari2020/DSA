@@ -217,6 +217,15 @@
         "stars": "0★",
         "tier": "Beginner Level"
       },
+      "Programming - Practice problem - Apples and oranges": {
+        "category": "star1",
+        "date": "2026-12-27T10:20:02.200Z",
+        "difficulty": "1",
+        "displayText": "1 (Beginner)",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level"
+      },
       "Programming - Recangle Covering": {
         "category": "star1",
         "date": "2026-12-27T10:19:03.303Z",
@@ -289,18 +298,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "Programming - Practice problem - Apples and oranges": {
-        "difficulty": "1",
-        "rating": 1,
-        "stars": "0★",
-        "tier": "Beginner Level",
+      "KPITMISCHIEF - KPITMISCHIEF": {
+        "difficulty": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level",
         "category": "star1",
-        "displayText": "1 (Beginner)",
-        "date": "2026-12-27T10:20:02.200Z"
+        "displayText": "Beginner",
+        "date": "2026-12-27T10:20:17.803Z"
       }
     },
-    "solved": 33,
-    "star1": 33,
+    "solved": 34,
+    "star1": 34,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
