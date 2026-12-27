@@ -496,6 +496,15 @@
         "stars": "0★",
         "tier": "Beginner Level"
       },
+      "Programming - Strong Password": {
+        "category": "star1",
+        "date": "2026-12-27T10:29:31.976Z",
+        "difficulty": "1",
+        "displayText": "1 (Beginner)",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level"
+      },
       "Programming - Word Guess": {
         "category": "star1",
         "date": "2026-12-27T10:22:17.957Z",
@@ -613,18 +622,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "Programming - Strong Password": {
-        "difficulty": "1",
-        "rating": 1,
-        "stars": "0★",
-        "tier": "Beginner Level",
+      "HOSTLAMPS - HOSTLAMPS": {
+        "difficulty": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level",
         "category": "star1",
-        "displayText": "1 (Beginner)",
-        "date": "2026-12-27T10:29:31.976Z"
+        "displayText": "Beginner",
+        "date": "2026-12-27T10:29:46.462Z"
       }
     },
-    "solved": 69,
-    "star1": 69,
+    "solved": 70,
+    "star1": 70,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
