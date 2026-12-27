@@ -46,6 +46,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "DIWALIPC - DIWALIPC": {
+        "category": "star1",
+        "date": "2026-12-27T10:19:36.792Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "EQBEND - EQBEND": {
         "category": "star1",
         "date": "2026-12-18T12:50:52.776Z",
@@ -262,18 +271,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "DIWALIPC - DIWALIPC": {
-        "difficulty": "Beginner",
-        "rating": null,
-        "stars": "1★",
-        "tier": "1★ Beginner Level",
+      "Programming - Diwali PC Build": {
+        "difficulty": "1",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level",
         "category": "star1",
-        "displayText": "Beginner",
-        "date": "2026-12-27T10:19:36.792Z"
+        "displayText": "1 (Beginner)",
+        "date": "2026-12-27T10:19:40.739Z"
       }
     },
-    "solved": 30,
-    "star1": 30,
+    "solved": 31,
+    "star1": 31,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
