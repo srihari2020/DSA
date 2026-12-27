@@ -316,6 +316,15 @@
         "stars": "0★",
         "tier": "Beginner Level"
       },
+      "Programming - Exam Result": {
+        "category": "star1",
+        "date": "2026-12-27T10:29:07.104Z",
+        "difficulty": "1",
+        "displayText": "1 (Beginner)",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level"
+      },
       "Programming - Ferris Wheel Rides": {
         "category": "star1",
         "date": "2026-12-27T10:27:06.851Z",
@@ -586,18 +595,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "Programming - Exam Result": {
-        "difficulty": "1",
-        "rating": 1,
-        "stars": "0★",
-        "tier": "Beginner Level",
+      "EXAMRES - Others' Submissions": {
+        "difficulty": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level",
         "category": "star1",
-        "displayText": "1 (Beginner)",
-        "date": "2026-12-27T10:29:07.104Z"
+        "displayText": "Beginner",
+        "date": "2026-12-27T10:29:17.384Z"
       }
     },
-    "solved": 66,
-    "star1": 66,
+    "solved": 67,
+    "star1": 67,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
