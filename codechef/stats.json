@@ -46,6 +46,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "CHRIDE - CHRIDE": {
+        "category": "star1",
+        "date": "2026-12-27T10:27:02.435Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "CLNAR - CLNAR": {
         "category": "star1",
         "date": "2026-12-27T10:20:38.772Z",
@@ -523,18 +532,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "CHRIDE - CHRIDE": {
-        "difficulty": "Beginner",
-        "rating": null,
-        "stars": "1★",
-        "tier": "1★ Beginner Level",
+      "Programming - Ferris Wheel Rides": {
+        "difficulty": "1",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level",
         "category": "star1",
-        "displayText": "Beginner",
-        "date": "2026-12-27T10:27:02.435Z"
+        "displayText": "1 (Beginner)",
+        "date": "2026-12-27T10:27:06.851Z"
       }
     },
-    "solved": 59,
-    "star1": 59,
+    "solved": 60,
+    "star1": 60,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
