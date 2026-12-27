@@ -172,6 +172,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "PAWNRUSH - PAWNRUSH": {
+        "category": "star1",
+        "date": "2026-12-27T10:25:47.614Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "Programming - Alarmmm": {
         "category": "star1",
         "date": "2026-12-18T06:42:42.567Z",
@@ -469,18 +478,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "PAWNRUSH - PAWNRUSH": {
-        "difficulty": "Beginner",
-        "rating": null,
-        "stars": "1★",
-        "tier": "1★ Beginner Level",
+      "Programming - Pawn Rush": {
+        "difficulty": "1",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level",
         "category": "star1",
-        "displayText": "Beginner",
-        "date": "2026-12-27T10:25:47.614Z"
+        "displayText": "1 (Beginner)",
+        "date": "2026-12-27T10:25:53.103Z"
       }
     },
-    "solved": 53,
-    "star1": 53,
+    "solved": 54,
+    "star1": 54,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
