@@ -109,6 +109,15 @@
         "stars": "0★",
         "tier": "Beginner Level"
       },
+      "Programming - Exact Change": {
+        "category": "star1",
+        "date": "2026-12-27T10:18:14.711Z",
+        "difficulty": "1",
+        "displayText": "1 (Beginner)",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level"
+      },
       "Programming - Find maximum in an Array": {
         "category": "star1",
         "date": "2026-12-18T06:43:41.533Z",
@@ -217,18 +226,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "Programming - Exact Change": {
-        "difficulty": "1",
-        "rating": 1,
-        "stars": "0★",
-        "tier": "Beginner Level",
+      "EVENODDS - EVENODDS": {
+        "difficulty": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level",
         "category": "star1",
-        "displayText": "1 (Beginner)",
-        "date": "2026-12-27T10:18:14.711Z"
+        "displayText": "Beginner",
+        "date": "2026-12-27T10:18:32.550Z"
       }
     },
-    "solved": 25,
-    "star1": 25,
+    "solved": 26,
+    "star1": 26,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
