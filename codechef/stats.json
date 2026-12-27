@@ -712,14 +712,14 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "FACHOCO - FACHOCO": {
-        "difficulty": "Beginner",
-        "rating": null,
-        "stars": "1★",
-        "tier": "1★ Beginner Level",
+      "Programming - Fair Chocolates": {
+        "difficulty": "1",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level",
         "category": "star1",
-        "displayText": "Beginner",
-        "date": "2026-12-27T10:31:50.628Z"
+        "displayText": "1 (Beginner)",
+        "date": "2026-12-27T10:31:53.566Z"
       }
     },
     "solved": 80,
