@@ -343,6 +343,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "RIBBONCUT - RIBBONCUT": {
+        "category": "star1",
+        "date": "2026-12-27T10:23:09.638Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "SANAGRA - SANAGRA": {
         "category": "star1",
         "date": "2026-12-27T10:22:38.929Z",
@@ -415,18 +424,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "RIBBONCUT - RIBBONCUT": {
-        "difficulty": "Beginner",
-        "rating": null,
-        "stars": "1★",
-        "tier": "1★ Beginner Level",
+      "Programming - Ribbon Cut": {
+        "difficulty": "1",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level",
         "category": "star1",
-        "displayText": "Beginner",
-        "date": "2026-12-27T10:23:09.638Z"
+        "displayText": "1 (Beginner)",
+        "date": "2026-12-27T10:23:15.203Z"
       }
     },
-    "solved": 47,
-    "star1": 47,
+    "solved": 48,
+    "star1": 48,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
