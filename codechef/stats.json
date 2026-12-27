@@ -91,6 +91,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "COMEBACKS - COMEBACKS": {
+        "category": "star1",
+        "date": "2026-12-27T10:32:58.737Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "COONO - COONO": {
         "category": "star1",
         "date": "2026-12-18T06:45:28.745Z",
@@ -766,18 +775,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "COMEBACKS - COMEBACKS": {
-        "difficulty": "Beginner",
-        "rating": null,
-        "stars": "1★",
-        "tier": "1★ Beginner Level",
+      "Programming - Anonymous Badges": {
+        "difficulty": "1",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level",
         "category": "star1",
-        "displayText": "Beginner",
-        "date": "2026-12-27T10:32:58.737Z"
+        "displayText": "1 (Beginner)",
+        "date": "2026-12-27T10:33:16.654Z"
       }
     },
-    "solved": 86,
-    "star1": 86,
+    "solved": 87,
+    "star1": 87,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
