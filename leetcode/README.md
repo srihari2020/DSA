@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/srihari2020/DSA/tree/master/LeetCode/0075-sort-colors) |
 | [0078-subsets](https://github.com/srihari2020/DSA/tree/master/LeetCode/0078-subsets) |
 | [0128-longest-consecutive-sequence](https://github.com/srihari2020/DSA/tree/master/LeetCode/0128-longest-consecutive-sequence) |
+| [0169-majority-element](https://github.com/srihari2020/DSA/tree/master/LeetCode/0169-majority-element) |
 | [0189-rotate-array](https://github.com/srihari2020/DSA/tree/master/LeetCode/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/srihari2020/DSA/tree/master/LeetCode/0209-minimum-size-subarray-sum) |
 | [0229-majority-element-ii](https://github.com/srihari2020/DSA/tree/master/LeetCode/0229-majority-element-ii) |
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0049-group-anagrams](https://github.com/srihari2020/DSA/tree/master/LeetCode/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/srihari2020/DSA/tree/master/LeetCode/0128-longest-consecutive-sequence) |
+| [0169-majority-element](https://github.com/srihari2020/DSA/tree/master/LeetCode/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/srihari2020/DSA/tree/master/LeetCode/0229-majority-element-ii) |
 | [0496-next-greater-element-i](https://github.com/srihari2020/DSA/tree/master/LeetCode/0496-next-greater-element-i) |
 | [0523-continuous-subarray-sum](https://github.com/srihari2020/DSA/tree/master/LeetCode/0523-continuous-subarray-sum) |
@@ -50,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0049-group-anagrams](https://github.com/srihari2020/DSA/tree/master/LeetCode/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/srihari2020/DSA/tree/master/LeetCode/0075-sort-colors) |
+| [0169-majority-element](https://github.com/srihari2020/DSA/tree/master/LeetCode/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/srihari2020/DSA/tree/master/LeetCode/0229-majority-element-ii) |
 | [1137-height-checker](https://github.com/srihari2020/DSA/tree/master/LeetCode/1137-height-checker) |
 | [4212-toggle-light-bulbs](https://github.com/srihari2020/DSA/tree/master/LeetCode/4212-toggle-light-bulbs) |
@@ -116,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/srihari2020/DSA/tree/master/LeetCode/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/srihari2020/DSA/tree/master/LeetCode/0169-majority-element) |
 | [0954-maximum-sum-circular-subarray](https://github.com/srihari2020/DSA/tree/master/LeetCode/0954-maximum-sum-circular-subarray) |
 ## Dynamic Programming
 |  |
@@ -133,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/srihari2020/DSA/tree/master/LeetCode/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/srihari2020/DSA/tree/master/LeetCode/0229-majority-element-ii) |
 | [2237-longest-palindrome-by-concatenating-two-letter-words](https://github.com/srihari2020/DSA/tree/master/LeetCode/2237-longest-palindrome-by-concatenating-two-letter-words) |
 ## Backtracking
@@ -203,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/srihari2020/DSA/tree/master/LeetCode/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/srihari2020/DSA/tree/master/LeetCode/0229-majority-element-ii) |
 ## Counting Sort
 |  |
