@@ -28,6 +28,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "CAKEQUEUE - CAKEQUEUE": {
+        "category": "star1",
+        "date": "2026-12-27T10:31:32.387Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "CHASE7 - CHASE7": {
         "category": "star1",
         "date": "2026-12-27T10:21:09.904Z",
@@ -703,18 +712,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "CAKEQUEUE - CAKEQUEUE": {
+      "FACHOCO - FACHOCO": {
         "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
         "tier": "1★ Beginner Level",
         "category": "star1",
         "displayText": "Beginner",
-        "date": "2026-12-27T10:31:32.387Z"
+        "date": "2026-12-27T10:31:50.628Z"
       }
     },
-    "solved": 79,
-    "star1": 79,
+    "solved": 80,
+    "star1": 80,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
