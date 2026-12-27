@@ -280,6 +280,15 @@
         "stars": "0★",
         "tier": "Beginner Level"
       },
+      "Programming - Ferris Wheel Rides": {
+        "category": "star1",
+        "date": "2026-12-27T10:27:06.851Z",
+        "difficulty": "1",
+        "displayText": "1 (Beginner)",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level"
+      },
       "Programming - Find maximum in an Array": {
         "category": "star1",
         "date": "2026-12-18T06:43:41.533Z",
@@ -532,18 +541,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "Programming - Ferris Wheel Rides": {
-        "difficulty": "1",
-        "rating": 1,
-        "stars": "0★",
-        "tier": "Beginner Level",
+      "DPNMAO22 - DPNMAO22": {
+        "difficulty": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level",
         "category": "star1",
-        "displayText": "1 (Beginner)",
-        "date": "2026-12-27T10:27:06.851Z"
+        "displayText": "Beginner",
+        "date": "2026-12-27T10:27:21.390Z"
       }
     },
-    "solved": 60,
-    "star1": 60,
+    "solved": 61,
+    "star1": 61,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
