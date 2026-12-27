@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/srihari2020/DSA/tree/master/LeetCode/0050-powx-n) |
 | [0066-plus-one](https://github.com/srihari2020/DSA/tree/master/LeetCode/0066-plus-one) |
 | [0189-rotate-array](https://github.com/srihari2020/DSA/tree/master/LeetCode/0189-rotate-array) |
+| [0231-power-of-two](https://github.com/srihari2020/DSA/tree/master/LeetCode/0231-power-of-two) |
 | [0365-water-and-jug-problem](https://github.com/srihari2020/DSA/tree/master/LeetCode/0365-water-and-jug-problem) |
 | [0523-continuous-subarray-sum](https://github.com/srihari2020/DSA/tree/master/LeetCode/0523-continuous-subarray-sum) |
 | [4275-traffic-signal-color](https://github.com/srihari2020/DSA/tree/master/LeetCode/4275-traffic-signal-color) |
@@ -109,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/srihari2020/DSA/tree/master/LeetCode/0050-powx-n) |
+| [0231-power-of-two](https://github.com/srihari2020/DSA/tree/master/LeetCode/0231-power-of-two) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -140,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/srihari2020/DSA/tree/master/LeetCode/0078-subsets) |
+| [0231-power-of-two](https://github.com/srihari2020/DSA/tree/master/LeetCode/0231-power-of-two) |
 ## Enumeration
 |  |
 | ------- |
