@@ -289,6 +289,15 @@
         "stars": "0★",
         "tier": "Beginner Level"
       },
+      "Programming - Ribbon Cut": {
+        "category": "star1",
+        "date": "2026-12-27T10:23:15.203Z",
+        "difficulty": "1",
+        "displayText": "1 (Beginner)",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level"
+      },
       "Programming - ScoreBoard": {
         "category": "star1",
         "date": "2026-12-18T06:45:33.645Z",
@@ -424,18 +433,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "Programming - Ribbon Cut": {
-        "difficulty": "1",
-        "rating": 1,
-        "stars": "0★",
-        "tier": "Beginner Level",
+      "HALFPIE - HALFPIE": {
+        "difficulty": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level",
         "category": "star1",
-        "displayText": "1 (Beginner)",
-        "date": "2026-12-27T10:23:15.203Z"
+        "displayText": "Beginner",
+        "date": "2026-12-27T10:23:37.348Z"
       }
     },
-    "solved": 48,
-    "star1": 48,
+    "solved": 49,
+    "star1": 49,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
