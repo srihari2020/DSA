@@ -118,6 +118,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "HALFPIE - HALFPIE": {
+        "category": "star1",
+        "date": "2026-12-27T10:23:37.348Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "KPITMISCHIEF - KPITMISCHIEF": {
         "category": "star1",
         "date": "2026-12-27T10:20:17.803Z",
@@ -433,18 +442,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "HALFPIE - HALFPIE": {
-        "difficulty": "Beginner",
-        "rating": null,
-        "stars": "1★",
-        "tier": "1★ Beginner Level",
+      "Programming - Half-Price Pie": {
+        "difficulty": "1",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level",
         "category": "star1",
-        "displayText": "Beginner",
-        "date": "2026-12-27T10:23:37.348Z"
+        "displayText": "1 (Beginner)",
+        "date": "2026-12-27T10:24:22.696Z"
       }
     },
-    "solved": 49,
-    "star1": 49,
+    "solved": 50,
+    "star1": 50,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
