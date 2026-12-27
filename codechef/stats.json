@@ -235,6 +235,15 @@
         "stars": "0★",
         "tier": "Beginner Level"
       },
+      "Programming - Channel Switching": {
+        "category": "star1",
+        "date": "2026-12-27T10:28:31.075Z",
+        "difficulty": "1",
+        "displayText": "1 (Beginner)",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level"
+      },
       "Programming - Chase Possible": {
         "category": "star1",
         "date": "2026-12-27T10:21:13.882Z",
@@ -568,18 +577,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "Programming - Channel Switching": {
-        "difficulty": "1",
-        "rating": 1,
-        "stars": "0★",
-        "tier": "Beginner Level",
+      "EXAMRES - EXAMRES": {
+        "difficulty": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level",
         "category": "star1",
-        "displayText": "1 (Beginner)",
-        "date": "2026-12-27T10:28:31.075Z"
+        "displayText": "Beginner",
+        "date": "2026-12-27T10:29:02.696Z"
       }
     },
-    "solved": 64,
-    "star1": 64,
+    "solved": 65,
+    "star1": 65,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
