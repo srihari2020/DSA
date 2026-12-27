@@ -244,6 +244,15 @@
         "stars": "0★",
         "tier": "Beginner Level"
       },
+      "Programming - Half-Price Pie": {
+        "category": "star1",
+        "date": "2026-12-27T10:24:22.696Z",
+        "difficulty": "1",
+        "displayText": "1 (Beginner)",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level"
+      },
       "Programming - Largest and Second Largest": {
         "category": "star1",
         "date": "2026-12-18T06:43:07.246Z",
@@ -442,18 +451,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "Programming - Half-Price Pie": {
-        "difficulty": "1",
-        "rating": 1,
-        "stars": "0★",
-        "tier": "Beginner Level",
+      "SQUASH - SQUASH": {
+        "difficulty": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level",
         "category": "star1",
-        "displayText": "1 (Beginner)",
-        "date": "2026-12-27T10:24:22.696Z"
+        "displayText": "Beginner",
+        "date": "2026-12-27T10:24:38.368Z"
       }
     },
-    "solved": 50,
-    "star1": 50,
+    "solved": 51,
+    "star1": 51,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
