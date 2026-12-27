@@ -226,6 +226,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "MARBLECOLL - MARBLECOLL": {
+        "category": "star1",
+        "date": "2026-12-27T10:31:12.853Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "MIDMATCH - MIDMATCH": {
         "category": "star1",
         "date": "2026-12-21T14:08:16.116Z",
@@ -685,18 +694,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "MARBLECOLL - MARBLECOLL": {
-        "difficulty": "Beginner",
-        "rating": null,
-        "stars": "1★",
-        "tier": "1★ Beginner Level",
+      "Programming - Marble Collection": {
+        "difficulty": "1",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level",
         "category": "star1",
-        "displayText": "Beginner",
-        "date": "2026-12-27T10:31:12.853Z"
+        "displayText": "1 (Beginner)",
+        "date": "2026-12-27T10:31:17.603Z"
       }
     },
-    "solved": 77,
-    "star1": 77,
+    "solved": 78,
+    "star1": 78,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
