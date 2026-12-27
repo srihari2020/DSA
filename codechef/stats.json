@@ -37,6 +37,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "CHDATA - CHDATA": {
+        "category": "star1",
+        "date": "2026-12-27T10:30:03.805Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "CHOCOMOCO - CHOCOMOCO": {
         "category": "star1",
         "date": "2026-12-18T06:45:57.298Z",
@@ -640,18 +649,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "CHDATA - CHDATA": {
+      "GEVILY19 - GEVILY19": {
         "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
         "tier": "1★ Beginner Level",
         "category": "star1",
         "displayText": "Beginner",
-        "date": "2026-12-27T10:30:03.805Z"
+        "date": "2026-12-27T10:30:20.814Z"
       }
     },
-    "solved": 72,
-    "star1": 72,
+    "solved": 73,
+    "star1": 73,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
