@@ -100,6 +100,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "KPITMISCHIEF - KPITMISCHIEF": {
+        "category": "star1",
+        "date": "2026-12-27T10:20:17.803Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "MIDMATCH - MIDMATCH": {
         "category": "star1",
         "date": "2026-12-21T14:08:16.116Z",
@@ -298,18 +307,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "KPITMISCHIEF - KPITMISCHIEF": {
+      "CLNAR - CLNAR": {
         "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
         "tier": "1★ Beginner Level",
         "category": "star1",
         "displayText": "Beginner",
-        "date": "2026-12-27T10:20:17.803Z"
+        "date": "2026-12-27T10:20:38.772Z"
       }
     },
-    "solved": 34,
-    "star1": 34,
+    "solved": 35,
+    "star1": 35,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
