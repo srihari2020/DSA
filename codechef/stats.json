@@ -91,6 +91,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "MINRECT - MINRECT": {
+        "category": "star1",
+        "date": "2026-12-27T10:18:58.383Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "ODDPWD - Others' Submissions": {
         "category": "star1",
         "date": "2026-12-18T06:40:40.188Z",
@@ -244,18 +253,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "MINRECT - MINRECT": {
-        "difficulty": "Beginner",
-        "rating": null,
-        "stars": "1★",
-        "tier": "1★ Beginner Level",
+      "Programming - Recangle Covering": {
+        "difficulty": "1",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level",
         "category": "star1",
-        "displayText": "Beginner",
-        "date": "2026-12-27T10:18:58.383Z"
+        "displayText": "1 (Beginner)",
+        "date": "2026-12-27T10:19:03.303Z"
       }
     },
-    "solved": 28,
-    "star1": 28,
+    "solved": 29,
+    "star1": 29,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
