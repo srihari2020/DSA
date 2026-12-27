@@ -307,6 +307,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "SHOPS2 - SHOPS2": {
+        "category": "star1",
+        "date": "2026-12-27T10:21:31.532Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "STRKCNT - STRKCNT": {
         "category": "star1",
         "date": "2026-12-21T14:36:14.532Z",
@@ -343,18 +352,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "SHOPS2 - SHOPS2": {
-        "difficulty": "Beginner",
-        "rating": null,
-        "stars": "1★",
-        "tier": "1★ Beginner Level",
+      "Programming - Shopping 2": {
+        "difficulty": "1",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level",
         "category": "star1",
-        "displayText": "Beginner",
-        "date": "2026-12-27T10:21:31.532Z"
+        "displayText": "1 (Beginner)",
+        "date": "2026-12-27T10:21:36.080Z"
       }
     },
-    "solved": 39,
-    "star1": 39,
+    "solved": 40,
+    "star1": 40,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
