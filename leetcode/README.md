@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/srihari2020/DSA/tree/master/LeetCode/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/srihari2020/DSA/tree/master/LeetCode/0049-group-anagrams) |
 | [2237-longest-palindrome-by-concatenating-two-letter-words](https://github.com/srihari2020/DSA/tree/master/LeetCode/2237-longest-palindrome-by-concatenating-two-letter-words) |
+| [4275-traffic-signal-color](https://github.com/srihari2020/DSA/tree/master/LeetCode/4275-traffic-signal-color) |
 | [4432-find-mismatched-segments-between-two-strings](https://github.com/srihari2020/DSA/tree/master/LeetCode/4432-find-mismatched-segments-between-two-strings) |
 | [4467-count-valid-substrings-i](https://github.com/srihari2020/DSA/tree/master/LeetCode/4467-count-valid-substrings-i) |
 | [4468-count-valid-substrings-ii](https://github.com/srihari2020/DSA/tree/master/LeetCode/4468-count-valid-substrings-ii) |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/srihari2020/DSA/tree/master/LeetCode/0189-rotate-array) |
 | [0365-water-and-jug-problem](https://github.com/srihari2020/DSA/tree/master/LeetCode/0365-water-and-jug-problem) |
 | [0523-continuous-subarray-sum](https://github.com/srihari2020/DSA/tree/master/LeetCode/0523-continuous-subarray-sum) |
+| [4275-traffic-signal-color](https://github.com/srihari2020/DSA/tree/master/LeetCode/4275-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
@@ -172,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0735-asteroid-collision](https://github.com/srihari2020/DSA/tree/master/LeetCode/0735-asteroid-collision) |
 | [4212-toggle-light-bulbs](https://github.com/srihari2020/DSA/tree/master/LeetCode/4212-toggle-light-bulbs) |
+| [4275-traffic-signal-color](https://github.com/srihari2020/DSA/tree/master/LeetCode/4275-traffic-signal-color) |
 ## Quicksort
 |  |
 | ------- |
