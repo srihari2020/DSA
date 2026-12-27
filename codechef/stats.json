@@ -667,6 +667,15 @@
         "stars": "0★",
         "tier": "Beginner Level"
       },
+      "Programming - Two Coupons": {
+        "category": "star1",
+        "date": "2026-12-27T10:34:45.743Z",
+        "difficulty": "1",
+        "displayText": "1 (Beginner)",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level"
+      },
       "Programming - Unique Ratings": {
         "category": "star1",
         "date": "2026-12-27T10:32:30.481Z",
@@ -820,18 +829,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "Programming - Two Coupons": {
+      "Programming - Shooting Streak": {
         "difficulty": "1",
         "rating": 1,
         "stars": "0★",
         "tier": "Beginner Level",
         "category": "star1",
         "displayText": "1 (Beginner)",
-        "date": "2026-12-27T10:34:45.743Z"
+        "date": "2026-12-27T10:35:00.951Z"
       }
     },
-    "solved": 92,
-    "star1": 92,
+    "solved": 93,
+    "star1": 93,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
