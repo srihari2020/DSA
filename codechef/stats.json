@@ -334,6 +334,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "SANAGRA - SANAGRA": {
+        "category": "star1",
+        "date": "2026-12-27T10:22:38.929Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "SHOOTSTREAK - SHOOTSTREAK": {
         "category": "star1",
         "date": "2026-12-23T15:19:07.167Z",
@@ -397,18 +406,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "SANAGRA - SANAGRA": {
-        "difficulty": "Beginner",
-        "rating": null,
-        "stars": "1★",
-        "tier": "1★ Beginner Level",
+      "Programming - Sentence Anagrams": {
+        "difficulty": "1",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level",
         "category": "star1",
-        "displayText": "Beginner",
-        "date": "2026-12-27T10:22:38.929Z"
+        "displayText": "1 (Beginner)",
+        "date": "2026-12-27T10:22:48.382Z"
       }
     },
-    "solved": 45,
-    "star1": 45,
+    "solved": 46,
+    "star1": 46,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
