@@ -568,6 +568,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "STRONGPWD - STRONGPWD": {
+        "category": "star1",
+        "date": "2026-12-27T10:29:28.013Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "SUMOFDIST - SUMOFDIST": {
         "category": "star1",
         "date": "2026-12-23T15:30:08.118Z",
@@ -604,18 +613,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "STRONGPWD - STRONGPWD": {
-        "difficulty": "Beginner",
-        "rating": null,
-        "stars": "1★",
-        "tier": "1★ Beginner Level",
+      "Programming - Strong Password": {
+        "difficulty": "1",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level",
         "category": "star1",
-        "displayText": "Beginner",
-        "date": "2026-12-27T10:29:28.013Z"
+        "displayText": "1 (Beginner)",
+        "date": "2026-12-27T10:29:31.976Z"
       }
     },
-    "solved": 68,
-    "star1": 68,
+    "solved": 69,
+    "star1": 69,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
