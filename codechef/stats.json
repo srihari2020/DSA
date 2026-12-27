@@ -712,6 +712,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "UNIQRA - UNIQRA": {
+        "category": "star1",
+        "date": "2026-12-27T10:32:26.615Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "VOCOUNT - VOCOUNT": {
         "category": "star1",
         "date": "2026-12-27T10:32:04.920Z",
@@ -739,18 +748,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "UNIQRA - UNIQRA": {
-        "difficulty": "Beginner",
-        "rating": null,
-        "stars": "1★",
-        "tier": "1★ Beginner Level",
+      "Programming - Unique Ratings": {
+        "difficulty": "1",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level",
         "category": "star1",
-        "displayText": "Beginner",
-        "date": "2026-12-27T10:32:26.615Z"
+        "displayText": "1 (Beginner)",
+        "date": "2026-12-27T10:32:30.481Z"
       }
     },
-    "solved": 83,
-    "star1": 83,
+    "solved": 84,
+    "star1": 84,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
