@@ -190,6 +190,15 @@
         "stars": "0★",
         "tier": "Beginner Level"
       },
+      "Programming - Recangle Covering": {
+        "category": "star1",
+        "date": "2026-12-27T10:19:03.303Z",
+        "difficulty": "1",
+        "displayText": "1 (Beginner)",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level"
+      },
       "Programming - ScoreBoard": {
         "category": "star1",
         "date": "2026-12-18T06:45:33.645Z",
@@ -253,18 +262,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "Programming - Recangle Covering": {
-        "difficulty": "1",
-        "rating": 1,
-        "stars": "0★",
-        "tier": "Beginner Level",
+      "DIWALIPC - DIWALIPC": {
+        "difficulty": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level",
         "category": "star1",
-        "displayText": "1 (Beginner)",
-        "date": "2026-12-27T10:19:03.303Z"
+        "displayText": "Beginner",
+        "date": "2026-12-27T10:19:36.792Z"
       }
     },
-    "solved": 29,
-    "star1": 29,
+    "solved": 30,
+    "star1": 30,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
