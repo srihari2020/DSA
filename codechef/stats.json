@@ -334,6 +334,15 @@
         "stars": "0★",
         "tier": "Beginner Level"
       },
+      "Programming - Count Vowels": {
+        "category": "star1",
+        "date": "2026-12-27T10:32:10.768Z",
+        "difficulty": "1",
+        "displayText": "1 (Beginner)",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level"
+      },
       "Programming - Diwali PC Build": {
         "category": "star1",
         "date": "2026-12-27T10:19:40.739Z",
@@ -730,18 +739,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "Programming - Count Vowels": {
-        "difficulty": "1",
-        "rating": 1,
-        "stars": "0★",
-        "tier": "Beginner Level",
+      "UNIQRA - UNIQRA": {
+        "difficulty": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level",
         "category": "star1",
-        "displayText": "1 (Beginner)",
-        "date": "2026-12-27T10:32:10.768Z"
+        "displayText": "Beginner",
+        "date": "2026-12-27T10:32:26.615Z"
       }
     },
-    "solved": 82,
-    "star1": 82,
+    "solved": 83,
+    "star1": 83,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
