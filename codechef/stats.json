@@ -352,6 +352,15 @@
         "stars": "0★",
         "tier": "Beginner Level"
       },
+      "Programming - Squash": {
+        "category": "star1",
+        "date": "2026-12-27T10:24:42.368Z",
+        "difficulty": "1",
+        "displayText": "1 (Beginner)",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level"
+      },
       "Programming - Word Guess": {
         "category": "star1",
         "date": "2026-12-27T10:22:17.957Z",
@@ -460,18 +469,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "Programming - Squash": {
-        "difficulty": "1",
-        "rating": 1,
-        "stars": "0★",
-        "tier": "Beginner Level",
+      "PAWNRUSH - PAWNRUSH": {
+        "difficulty": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level",
         "category": "star1",
-        "displayText": "1 (Beginner)",
-        "date": "2026-12-27T10:24:42.368Z"
+        "displayText": "Beginner",
+        "date": "2026-12-27T10:25:47.614Z"
       }
     },
-    "solved": 52,
-    "star1": 52,
+    "solved": 53,
+    "star1": 53,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
