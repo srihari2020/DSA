@@ -10,6 +10,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "BMC15A - BMC15A": {
+        "category": "star1",
+        "date": "2026-12-27T10:19:57.586Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "BROKENKEYS - BROKENKEYS": {
         "category": "star1",
         "date": "2026-12-23T15:49:44.271Z",
@@ -280,18 +289,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "BMC15A - BMC15A": {
-        "difficulty": "Beginner",
-        "rating": null,
-        "stars": "1★",
-        "tier": "1★ Beginner Level",
+      "Programming - Practice problem - Apples and oranges": {
+        "difficulty": "1",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level",
         "category": "star1",
-        "displayText": "Beginner",
-        "date": "2026-12-27T10:19:57.586Z"
+        "displayText": "1 (Beginner)",
+        "date": "2026-12-27T10:20:02.200Z"
       }
     },
-    "solved": 32,
-    "star1": 32,
+    "solved": 33,
+    "star1": 33,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
