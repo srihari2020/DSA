@@ -325,6 +325,15 @@
         "stars": "0★",
         "tier": "Beginner Level"
       },
+      "Programming - Beginnings and Endings": {
+        "category": "star1",
+        "date": "2026-12-27T10:33:33.266Z",
+        "difficulty": "1",
+        "displayText": "1 (Beginner)",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level"
+      },
       "Programming - Channel Switching": {
         "category": "star1",
         "date": "2026-12-27T10:28:31.075Z",
@@ -784,18 +793,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "Programming - Beginnings and Endings": {
+      "Programming - Catch the Bus": {
         "difficulty": "1",
         "rating": 1,
         "stars": "0★",
         "tier": "Beginner Level",
         "category": "star1",
         "displayText": "1 (Beginner)",
-        "date": "2026-12-27T10:33:33.266Z"
+        "date": "2026-12-27T10:33:50.619Z"
       }
     },
-    "solved": 88,
-    "star1": 88,
+    "solved": 89,
+    "star1": 89,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
