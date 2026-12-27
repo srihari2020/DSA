@@ -280,6 +280,15 @@
         "stars": "0★",
         "tier": "Beginner Level"
       },
+      "Programming - Shopping 2": {
+        "category": "star1",
+        "date": "2026-12-27T10:21:36.080Z",
+        "difficulty": "1",
+        "displayText": "1 (Beginner)",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level"
+      },
       "Programming - Signal Propagation": {
         "category": "star1",
         "date": "2026-12-27T10:20:50.895Z",
@@ -352,18 +361,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "Programming - Shopping 2": {
-        "difficulty": "1",
-        "rating": 1,
-        "stars": "0★",
-        "tier": "Beginner Level",
+      "MULTITAB - MULTITAB": {
+        "difficulty": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level",
         "category": "star1",
-        "displayText": "1 (Beginner)",
-        "date": "2026-12-27T10:21:36.080Z"
+        "displayText": "Beginner",
+        "date": "2026-12-27T10:21:53.741Z"
       }
     },
-    "solved": 40,
-    "star1": 40,
+    "solved": 41,
+    "star1": 41,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
