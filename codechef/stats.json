@@ -64,6 +64,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "EVENODDS - EVENODDS": {
+        "category": "star1",
+        "date": "2026-12-27T10:18:32.550Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "FIVECOIN - FIVECOIN": {
         "category": "star1",
         "date": "2026-12-27T10:18:08.908Z",
@@ -226,18 +235,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "EVENODDS - EVENODDS": {
-        "difficulty": "Beginner",
-        "rating": null,
-        "stars": "1★",
-        "tier": "1★ Beginner Level",
+      "Programming - Even the Odds": {
+        "difficulty": "1",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level",
         "category": "star1",
-        "displayText": "Beginner",
-        "date": "2026-12-27T10:18:32.550Z"
+        "displayText": "1 (Beginner)",
+        "date": "2026-12-27T10:18:37.942Z"
       }
     },
-    "solved": 26,
-    "star1": 26,
+    "solved": 27,
+    "star1": 27,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
