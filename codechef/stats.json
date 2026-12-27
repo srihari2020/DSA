@@ -118,6 +118,15 @@
         "stars": "0★",
         "tier": "Beginner Level"
       },
+      "Programming - Even the Odds": {
+        "category": "star1",
+        "date": "2026-12-27T10:18:37.942Z",
+        "difficulty": "1",
+        "displayText": "1 (Beginner)",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level"
+      },
       "Programming - Exact Change": {
         "category": "star1",
         "date": "2026-12-27T10:18:14.711Z",
@@ -235,18 +244,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "Programming - Even the Odds": {
-        "difficulty": "1",
-        "rating": 1,
-        "stars": "0★",
-        "tier": "Beginner Level",
+      "MINRECT - MINRECT": {
+        "difficulty": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level",
         "category": "star1",
-        "displayText": "1 (Beginner)",
-        "date": "2026-12-27T10:18:37.942Z"
+        "displayText": "Beginner",
+        "date": "2026-12-27T10:18:58.383Z"
       }
     },
-    "solved": 27,
-    "star1": 27,
+    "solved": 28,
+    "star1": 28,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
