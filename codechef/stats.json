@@ -28,6 +28,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "CHASE7 - CHASE7": {
+        "category": "star1",
+        "date": "2026-12-27T10:21:09.904Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "CHOCOMOCO - CHOCOMOCO": {
         "category": "star1",
         "date": "2026-12-18T06:45:57.298Z",
@@ -325,18 +334,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "CHASE7 - CHASE7": {
-        "difficulty": "Beginner",
-        "rating": null,
-        "stars": "1★",
-        "tier": "1★ Beginner Level",
+      "Programming - Chase Possible": {
+        "difficulty": "1",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level",
         "category": "star1",
-        "displayText": "Beginner",
-        "date": "2026-12-27T10:21:09.904Z"
+        "displayText": "1 (Beginner)",
+        "date": "2026-12-27T10:21:13.882Z"
       }
     },
-    "solved": 37,
-    "star1": 37,
+    "solved": 38,
+    "star1": 38,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
