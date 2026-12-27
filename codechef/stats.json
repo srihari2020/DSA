@@ -676,6 +676,15 @@
         "stars": "0★",
         "tier": "Beginner Level"
       },
+      "Programming - Sum of Distances": {
+        "category": "star1",
+        "date": "2026-12-27T10:35:18.667Z",
+        "difficulty": "1",
+        "displayText": "1 (Beginner)",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level"
+      },
       "Programming - Two Coupons": {
         "category": "star1",
         "date": "2026-12-27T10:34:45.743Z",
@@ -838,18 +847,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "Programming - Sum of Distances": {
+      "Programming - Broken Keys": {
         "difficulty": "1",
         "rating": 1,
         "stars": "0★",
         "tier": "Beginner Level",
         "category": "star1",
         "displayText": "1 (Beginner)",
-        "date": "2026-12-27T10:35:18.667Z"
+        "date": "2026-12-27T10:35:35.622Z"
       }
     },
-    "solved": 94,
-    "star1": 94,
+    "solved": 95,
+    "star1": 95,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
