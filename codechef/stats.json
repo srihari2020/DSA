@@ -163,6 +163,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "EXAMRES - Others' Submissions": {
+        "category": "star1",
+        "date": "2026-12-27T10:29:17.384Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "FIVECOIN - FIVECOIN": {
         "category": "star1",
         "date": "2026-12-27T10:18:08.908Z",
@@ -595,18 +604,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "EXAMRES - Others' Submissions": {
+      "STRONGPWD - STRONGPWD": {
         "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
         "tier": "1★ Beginner Level",
         "category": "star1",
         "displayText": "Beginner",
-        "date": "2026-12-27T10:29:17.384Z"
+        "date": "2026-12-27T10:29:28.013Z"
       }
     },
-    "solved": 67,
-    "star1": 67,
+    "solved": 68,
+    "star1": 68,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
