@@ -118,6 +118,15 @@
         "stars": "0★",
         "tier": "Beginner Level"
       },
+      "Programming - Move all the zeros to the last": {
+        "category": "star1",
+        "date": "2026-12-27T10:17:35.120Z",
+        "difficulty": "1",
+        "displayText": "1 (Beginner)",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level"
+      },
       "Programming - Odd Password": {
         "category": "star1",
         "date": "2026-12-18T06:39:45.510Z",
@@ -199,18 +208,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "Programming - Move all the zeros to the last": {
-        "difficulty": "1",
-        "rating": 1,
-        "stars": "0★",
-        "tier": "Beginner Level",
+      "FIVECOIN - FIVECOIN": {
+        "difficulty": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level",
         "category": "star1",
-        "displayText": "1 (Beginner)",
-        "date": "2026-12-27T10:17:35.120Z"
+        "displayText": "Beginner",
+        "date": "2026-12-27T10:18:08.908Z"
       }
     },
-    "solved": 23,
-    "star1": 23,
+    "solved": 24,
+    "star1": 24,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
