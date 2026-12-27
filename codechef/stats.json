@@ -64,6 +64,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "FIVECOIN - FIVECOIN": {
+        "category": "star1",
+        "date": "2026-12-27T10:18:08.908Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "MIDMATCH - MIDMATCH": {
         "category": "star1",
         "date": "2026-12-21T14:08:16.116Z",
@@ -208,18 +217,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "FIVECOIN - FIVECOIN": {
-        "difficulty": "Beginner",
-        "rating": null,
-        "stars": "1★",
-        "tier": "1★ Beginner Level",
+      "Programming - Exact Change": {
+        "difficulty": "1",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level",
         "category": "star1",
-        "displayText": "Beginner",
-        "date": "2026-12-27T10:18:08.908Z"
+        "displayText": "1 (Beginner)",
+        "date": "2026-12-27T10:18:14.711Z"
       }
     },
-    "solved": 24,
-    "star1": 24,
+    "solved": 25,
+    "star1": 25,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
