@@ -163,6 +163,15 @@
         "stars": "0★",
         "tier": "Beginner Level"
       },
+      "Programming - Chase Possible": {
+        "category": "star1",
+        "date": "2026-12-27T10:21:13.882Z",
+        "difficulty": "1",
+        "displayText": "1 (Beginner)",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level"
+      },
       "Programming - Chef and Consecutive Ones": {
         "category": "star1",
         "date": "2026-12-27T10:16:46.185Z",
@@ -334,18 +343,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "Programming - Chase Possible": {
-        "difficulty": "1",
-        "rating": 1,
-        "stars": "0★",
-        "tier": "Beginner Level",
+      "SHOPS2 - SHOPS2": {
+        "difficulty": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level",
         "category": "star1",
-        "displayText": "1 (Beginner)",
-        "date": "2026-12-27T10:21:13.882Z"
+        "displayText": "Beginner",
+        "date": "2026-12-27T10:21:31.532Z"
       }
     },
-    "solved": 38,
-    "star1": 38,
+    "solved": 39,
+    "star1": 39,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
