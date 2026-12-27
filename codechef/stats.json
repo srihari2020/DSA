@@ -100,6 +100,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "DPNMAO22 - DPNMAO22": {
+        "category": "star1",
+        "date": "2026-12-27T10:27:21.390Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "EQBEND - EQBEND": {
         "category": "star1",
         "date": "2026-12-18T12:50:52.776Z",
@@ -541,18 +550,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "DPNMAO22 - DPNMAO22": {
-        "difficulty": "Beginner",
-        "rating": null,
-        "stars": "1★",
-        "tier": "1★ Beginner Level",
+      "Programming - Fixed Vowel Permutations": {
+        "difficulty": "1",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level",
         "category": "star1",
-        "displayText": "Beginner",
-        "date": "2026-12-27T10:27:21.390Z"
+        "displayText": "1 (Beginner)",
+        "date": "2026-12-27T10:27:45.480Z"
       }
     },
-    "solved": 61,
-    "star1": 61,
+    "solved": 62,
+    "star1": 62,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
