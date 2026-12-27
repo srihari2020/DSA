@@ -703,6 +703,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "VOCOUNT - VOCOUNT": {
+        "category": "star1",
+        "date": "2026-12-27T10:32:04.920Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "VOWUN - VOWUN": {
         "category": "star1",
         "date": "2026-12-21T13:58:56.644Z",
@@ -721,18 +730,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "VOCOUNT - VOCOUNT": {
-        "difficulty": "Beginner",
-        "rating": null,
-        "stars": "1★",
-        "tier": "1★ Beginner Level",
+      "Programming - Count Vowels": {
+        "difficulty": "1",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level",
         "category": "star1",
-        "displayText": "Beginner",
-        "date": "2026-12-27T10:32:04.920Z"
+        "displayText": "1 (Beginner)",
+        "date": "2026-12-27T10:32:10.768Z"
       }
     },
-    "solved": 81,
-    "star1": 81,
+    "solved": 82,
+    "star1": 82,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
