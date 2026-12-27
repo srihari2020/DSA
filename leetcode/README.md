@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/srihari2020/DSA/tree/master/LeetCode/0066-plus-one) |
 | [0189-rotate-array](https://github.com/srihari2020/DSA/tree/master/LeetCode/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/srihari2020/DSA/tree/master/LeetCode/0231-power-of-two) |
+| [0263-ugly-number](https://github.com/srihari2020/DSA/tree/master/LeetCode/0263-ugly-number) |
 | [0365-water-and-jug-problem](https://github.com/srihari2020/DSA/tree/master/LeetCode/0365-water-and-jug-problem) |
 | [0523-continuous-subarray-sum](https://github.com/srihari2020/DSA/tree/master/LeetCode/0523-continuous-subarray-sum) |
 | [4275-traffic-signal-color](https://github.com/srihari2020/DSA/tree/master/LeetCode/4275-traffic-signal-color) |
