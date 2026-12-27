@@ -55,6 +55,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "CHSWTCH - CHSWTCH": {
+        "category": "star1",
+        "date": "2026-12-27T10:28:01.306Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "CLNAR - CLNAR": {
         "category": "star1",
         "date": "2026-12-27T10:20:38.772Z",
@@ -559,18 +568,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "CHSWTCH - CHSWTCH": {
-        "difficulty": "Beginner",
-        "rating": null,
-        "stars": "1★",
-        "tier": "1★ Beginner Level",
+      "Programming - Channel Switching": {
+        "difficulty": "1",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level",
         "category": "star1",
-        "displayText": "Beginner",
-        "date": "2026-12-27T10:28:01.306Z"
+        "displayText": "1 (Beginner)",
+        "date": "2026-12-27T10:28:31.075Z"
       }
     },
-    "solved": 63,
-    "star1": 63,
+    "solved": 64,
+    "star1": 64,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
