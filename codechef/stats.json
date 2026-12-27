@@ -424,6 +424,15 @@
         "stars": "0★",
         "tier": "Beginner Level"
       },
+      "Programming - Five Setters": {
+        "category": "star1",
+        "date": "2026-12-27T10:32:46.947Z",
+        "difficulty": "1",
+        "displayText": "1 (Beginner)",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level"
+      },
       "Programming - Fixed Vowel Permutations": {
         "category": "star1",
         "date": "2026-12-27T10:27:45.480Z",
@@ -757,18 +766,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "Programming - Five Setters": {
-        "difficulty": "1",
-        "rating": 1,
-        "stars": "0★",
-        "tier": "Beginner Level",
+      "COMEBACKS - COMEBACKS": {
+        "difficulty": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level",
         "category": "star1",
-        "displayText": "1 (Beginner)",
-        "date": "2026-12-27T10:32:46.947Z"
+        "displayText": "Beginner",
+        "date": "2026-12-27T10:32:58.737Z"
       }
     },
-    "solved": 85,
-    "star1": 85,
+    "solved": 86,
+    "star1": 86,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
