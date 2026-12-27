@@ -442,6 +442,15 @@
         "stars": "0★",
         "tier": "Beginner Level"
       },
+      "Programming - Marble Collection": {
+        "category": "star1",
+        "date": "2026-12-27T10:31:17.603Z",
+        "difficulty": "1",
+        "displayText": "1 (Beginner)",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level"
+      },
       "Programming - Move all the zeros to the last": {
         "category": "star1",
         "date": "2026-12-27T10:17:35.120Z",
@@ -694,18 +703,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "Programming - Marble Collection": {
-        "difficulty": "1",
-        "rating": 1,
-        "stars": "0★",
-        "tier": "Beginner Level",
+      "CAKEQUEUE - CAKEQUEUE": {
+        "difficulty": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level",
         "category": "star1",
-        "displayText": "1 (Beginner)",
-        "date": "2026-12-27T10:31:17.603Z"
+        "displayText": "Beginner",
+        "date": "2026-12-27T10:31:32.387Z"
       }
     },
-    "solved": 78,
-    "star1": 78,
+    "solved": 79,
+    "star1": 79,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
