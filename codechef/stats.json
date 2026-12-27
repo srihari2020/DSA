@@ -757,14 +757,14 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "FIVESETS - FIVESETS": {
-        "difficulty": "Beginner",
-        "rating": null,
-        "stars": "1★",
-        "tier": "1★ Beginner Level",
+      "Programming - Five Setters": {
+        "difficulty": "1",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level",
         "category": "star1",
-        "displayText": "Beginner",
-        "date": "2026-12-27T10:32:43.662Z"
+        "displayText": "1 (Beginner)",
+        "date": "2026-12-27T10:32:46.947Z"
       }
     },
     "solved": 85,
