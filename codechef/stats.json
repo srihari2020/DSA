@@ -388,6 +388,15 @@
         "stars": "0★",
         "tier": "Beginner Level"
       },
+      "Programming - Hostel Lamps": {
+        "category": "star1",
+        "date": "2026-12-27T10:29:50.177Z",
+        "difficulty": "1",
+        "displayText": "1 (Beginner)",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level"
+      },
       "Programming - Largest and Second Largest": {
         "category": "star1",
         "date": "2026-12-18T06:43:07.246Z",
@@ -631,18 +640,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "Programming - Hostel Lamps": {
-        "difficulty": "1",
-        "rating": 1,
-        "stars": "0★",
-        "tier": "Beginner Level",
+      "CHDATA - CHDATA": {
+        "difficulty": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level",
         "category": "star1",
-        "displayText": "1 (Beginner)",
-        "date": "2026-12-27T10:29:50.177Z"
+        "displayText": "Beginner",
+        "date": "2026-12-27T10:30:03.805Z"
       }
     },
-    "solved": 71,
-    "star1": 71,
+    "solved": 72,
+    "star1": 72,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
