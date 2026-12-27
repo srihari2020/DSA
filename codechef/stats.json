@@ -406,6 +406,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "SQUASH - SQUASH": {
+        "category": "star1",
+        "date": "2026-12-27T10:24:38.368Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "STRKCNT - STRKCNT": {
         "category": "star1",
         "date": "2026-12-21T14:36:14.532Z",
@@ -451,18 +460,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "SQUASH - SQUASH": {
-        "difficulty": "Beginner",
-        "rating": null,
-        "stars": "1★",
-        "tier": "1★ Beginner Level",
+      "Programming - Squash": {
+        "difficulty": "1",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level",
         "category": "star1",
-        "displayText": "Beginner",
-        "date": "2026-12-27T10:24:38.368Z"
+        "displayText": "1 (Beginner)",
+        "date": "2026-12-27T10:24:42.368Z"
       }
     },
-    "solved": 51,
-    "star1": 51,
+    "solved": 52,
+    "star1": 52,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
