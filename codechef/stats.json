@@ -388,6 +388,15 @@
         "stars": "0★",
         "tier": "Beginner Level"
       },
+      "Programming - Fair Chocolates": {
+        "category": "star1",
+        "date": "2026-12-27T10:31:53.566Z",
+        "difficulty": "1",
+        "displayText": "1 (Beginner)",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level"
+      },
       "Programming - Ferris Wheel Rides": {
         "category": "star1",
         "date": "2026-12-27T10:27:06.851Z",
@@ -712,18 +721,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "Programming - Fair Chocolates": {
-        "difficulty": "1",
-        "rating": 1,
-        "stars": "0★",
-        "tier": "Beginner Level",
+      "VOCOUNT - VOCOUNT": {
+        "difficulty": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level",
         "category": "star1",
-        "displayText": "1 (Beginner)",
-        "date": "2026-12-27T10:31:53.566Z"
+        "displayText": "Beginner",
+        "date": "2026-12-27T10:32:04.920Z"
       }
     },
-    "solved": 80,
-    "star1": 80,
+    "solved": 81,
+    "star1": 81,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
