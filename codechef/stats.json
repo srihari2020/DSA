@@ -235,6 +235,15 @@
         "stars": "0★",
         "tier": "Beginner Level"
       },
+      "Programming - Double and Drop (Easy)": {
+        "category": "star1",
+        "date": "2026-12-27T10:26:45.257Z",
+        "difficulty": "1",
+        "displayText": "1 (Beginner)",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level"
+      },
       "Programming - Even the Odds": {
         "category": "star1",
         "date": "2026-12-27T10:18:37.942Z",
@@ -514,18 +523,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "Programming - Double and Drop (Easy)": {
-        "difficulty": "1",
-        "rating": 1,
-        "stars": "0★",
-        "tier": "Beginner Level",
+      "CHRIDE - CHRIDE": {
+        "difficulty": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level",
         "category": "star1",
-        "displayText": "1 (Beginner)",
-        "date": "2026-12-27T10:26:45.257Z"
+        "displayText": "Beginner",
+        "date": "2026-12-27T10:27:02.435Z"
       }
     },
-    "solved": 58,
-    "star1": 58,
+    "solved": 59,
+    "star1": 59,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
