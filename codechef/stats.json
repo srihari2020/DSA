@@ -523,6 +523,15 @@
         "stars": "0★",
         "tier": "Beginner Level"
       },
+      "Programming - Max Median": {
+        "category": "star1",
+        "date": "2026-12-27T10:34:05.493Z",
+        "difficulty": "1",
+        "displayText": "1 (Beginner)",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level"
+      },
       "Programming - Move all the zeros to the last": {
         "category": "star1",
         "date": "2026-12-27T10:17:35.120Z",
@@ -802,18 +811,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "Programming - Max Median": {
+      "Programming - Streak Count": {
         "difficulty": "1",
         "rating": 1,
         "stars": "0★",
         "tier": "Beginner Level",
         "category": "star1",
         "displayText": "1 (Beginner)",
-        "date": "2026-12-27T10:34:05.493Z"
+        "date": "2026-12-27T10:34:21.398Z"
       }
     },
-    "solved": 90,
-    "star1": 90,
+    "solved": 91,
+    "star1": 91,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
