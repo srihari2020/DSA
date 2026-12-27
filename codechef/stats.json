@@ -37,6 +37,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "CLNAR - CLNAR": {
+        "category": "star1",
+        "date": "2026-12-27T10:20:38.772Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "COONO - COONO": {
         "category": "star1",
         "date": "2026-12-18T06:45:28.745Z",
@@ -307,18 +316,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "CLNAR - CLNAR": {
-        "difficulty": "Beginner",
-        "rating": null,
-        "stars": "1★",
-        "tier": "1★ Beginner Level",
+      "Programming - Signal Propagation": {
+        "difficulty": "1",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level",
         "category": "star1",
-        "displayText": "Beginner",
-        "date": "2026-12-27T10:20:38.772Z"
+        "displayText": "1 (Beginner)",
+        "date": "2026-12-27T10:20:50.895Z"
       }
     },
-    "solved": 35,
-    "star1": 35,
+    "solved": 36,
+    "star1": 36,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
