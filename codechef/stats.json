@@ -109,6 +109,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "EXACTKMOVES - EXACTKMOVES": {
+        "category": "star1",
+        "date": "2026-12-27T10:26:20.554Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "FIVECOIN - FIVECOIN": {
         "category": "star1",
         "date": "2026-12-27T10:18:08.908Z",
@@ -487,18 +496,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "EXACTKMOVES - EXACTKMOVES": {
-        "difficulty": "Beginner",
-        "rating": null,
-        "stars": "1★",
-        "tier": "1★ Beginner Level",
+      "Programming - Exactly K Moves": {
+        "difficulty": "1",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level",
         "category": "star1",
-        "displayText": "Beginner",
-        "date": "2026-12-27T10:26:20.554Z"
+        "displayText": "1 (Beginner)",
+        "date": "2026-12-27T10:26:25.299Z"
       }
     },
-    "solved": 55,
-    "star1": 55,
+    "solved": 56,
+    "star1": 56,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
