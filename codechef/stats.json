@@ -316,6 +316,15 @@
         "stars": "0★",
         "tier": "Beginner Level"
       },
+      "Programming - Anonymous Badges": {
+        "category": "star1",
+        "date": "2026-12-27T10:33:16.654Z",
+        "difficulty": "1",
+        "displayText": "1 (Beginner)",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level"
+      },
       "Programming - Channel Switching": {
         "category": "star1",
         "date": "2026-12-27T10:28:31.075Z",
@@ -775,18 +784,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "Programming - Anonymous Badges": {
+      "Programming - Beginnings and Endings": {
         "difficulty": "1",
         "rating": 1,
         "stars": "0★",
         "tier": "Beginner Level",
         "category": "star1",
         "displayText": "1 (Beginner)",
-        "date": "2026-12-27T10:33:16.654Z"
+        "date": "2026-12-27T10:33:33.266Z"
       }
     },
-    "solved": 87,
-    "star1": 87,
+    "solved": 88,
+    "star1": 88,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
