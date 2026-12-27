@@ -253,6 +253,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "MUSEUMTICKET - MUSEUMTICKET": {
+        "category": "star1",
+        "date": "2026-12-27T10:30:55.554Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "ODDPWD - Others' Submissions": {
         "category": "star1",
         "date": "2026-12-18T06:40:40.188Z",
@@ -667,18 +676,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "MUSEUMTICKET - MUSEUMTICKET": {
-        "difficulty": "Beginner",
-        "rating": null,
-        "stars": "1★",
-        "tier": "1★ Beginner Level",
+      "Programming - Museum Tickets": {
+        "difficulty": "1",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level",
         "category": "star1",
-        "displayText": "Beginner",
-        "date": "2026-12-27T10:30:55.554Z"
+        "displayText": "1 (Beginner)",
+        "date": "2026-12-27T10:31:00.051Z"
       }
     },
-    "solved": 75,
-    "star1": 75,
+    "solved": 76,
+    "star1": 76,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
