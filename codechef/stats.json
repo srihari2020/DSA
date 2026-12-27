@@ -91,6 +91,15 @@
         "stars": "0★",
         "tier": "Beginner Level"
       },
+      "Programming - Chef and Consecutive Ones": {
+        "category": "star1",
+        "date": "2026-12-27T10:16:46.185Z",
+        "difficulty": "1",
+        "displayText": "1 (Beginner)",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level"
+      },
       "Programming - Find maximum in an Array": {
         "category": "star1",
         "date": "2026-12-18T06:43:41.533Z",
@@ -190,18 +199,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "Programming - Chef and Consecutive Ones": {
+      "Programming - Move all the zeros to the last": {
         "difficulty": "1",
         "rating": 1,
         "stars": "0★",
         "tier": "Beginner Level",
         "category": "star1",
         "displayText": "1 (Beginner)",
-        "date": "2026-12-27T10:16:46.185Z"
+        "date": "2026-12-27T10:17:35.120Z"
       }
     },
-    "solved": 22,
-    "star1": 22,
+    "solved": 23,
+    "star1": 23,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
