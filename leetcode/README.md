@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0523-continuous-subarray-sum](https://github.com/srihari2020/DSA/tree/master/LeetCode/0523-continuous-subarray-sum) |
 | [0735-asteroid-collision](https://github.com/srihari2020/DSA/tree/master/LeetCode/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/srihari2020/DSA/tree/master/LeetCode/0739-daily-temperatures) |
+| [0745-find-smallest-letter-greater-than-target](https://github.com/srihari2020/DSA/tree/master/LeetCode/0745-find-smallest-letter-greater-than-target) |
 | [0954-maximum-sum-circular-subarray](https://github.com/srihari2020/DSA/tree/master/LeetCode/0954-maximum-sum-circular-subarray) |
 | [1137-height-checker](https://github.com/srihari2020/DSA/tree/master/LeetCode/1137-height-checker) |
 | [2237-longest-palindrome-by-concatenating-two-letter-words](https://github.com/srihari2020/DSA/tree/master/LeetCode/2237-longest-palindrome-by-concatenating-two-letter-words) |
@@ -204,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/srihari2020/DSA/tree/master/LeetCode/0035-search-insert-position) |
 | [0209-minimum-size-subarray-sum](https://github.com/srihari2020/DSA/tree/master/LeetCode/0209-minimum-size-subarray-sum) |
 | [0349-intersection-of-two-arrays](https://github.com/srihari2020/DSA/tree/master/LeetCode/0349-intersection-of-two-arrays) |
+| [0745-find-smallest-letter-greater-than-target](https://github.com/srihari2020/DSA/tree/master/LeetCode/0745-find-smallest-letter-greater-than-target) |
 ## Sliding Window
 |  |
 | ------- |
