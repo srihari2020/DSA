@@ -334,6 +334,15 @@
         "stars": "0★",
         "tier": "Beginner Level"
       },
+      "Programming - Broken Keys": {
+        "category": "star1",
+        "date": "2026-12-27T10:35:35.622Z",
+        "difficulty": "1",
+        "displayText": "1 (Beginner)",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level"
+      },
       "Programming - Catch the Bus": {
         "category": "star1",
         "date": "2026-12-27T10:33:50.619Z",
@@ -847,18 +856,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "Programming - Broken Keys": {
-        "difficulty": "1",
-        "rating": 1,
-        "stars": "0★",
-        "tier": "Beginner Level",
+      "SILMED - SILMED": {
+        "difficulty": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level",
         "category": "star1",
-        "displayText": "1 (Beginner)",
-        "date": "2026-12-27T10:35:35.622Z"
+        "displayText": "Beginner",
+        "date": "2026-12-28T14:09:38.894Z"
       }
     },
-    "solved": 95,
-    "star1": 95,
+    "solved": 96,
+    "star1": 96,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
