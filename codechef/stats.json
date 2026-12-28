@@ -775,6 +775,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "SMSTR - SMSTR": {
+        "category": "star1",
+        "date": "2026-12-28T14:50:48.573Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "SQUASH - SQUASH": {
         "category": "star1",
         "date": "2026-12-27T10:24:38.368Z",
@@ -865,18 +874,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "SMSTR - SMSTR": {
+      "FANLA - FANLA": {
         "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
         "tier": "1★ Beginner Level",
         "category": "star1",
         "displayText": "Beginner",
-        "date": "2026-12-28T14:50:48.573Z"
+        "date": "2026-12-28T15:05:27.359Z"
       }
     },
-    "solved": 97,
-    "star1": 97,
+    "solved": 98,
+    "star1": 98,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
