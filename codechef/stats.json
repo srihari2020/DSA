@@ -766,6 +766,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "SILMED - SILMED": {
+        "category": "star1",
+        "date": "2026-12-28T14:09:38.894Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "SQUASH - SQUASH": {
         "category": "star1",
         "date": "2026-12-27T10:24:38.368Z",
@@ -856,18 +865,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "SILMED - SILMED": {
+      "SMSTR - SMSTR": {
         "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
         "tier": "1★ Beginner Level",
         "category": "star1",
         "displayText": "Beginner",
-        "date": "2026-12-28T14:09:38.894Z"
+        "date": "2026-12-28T14:50:48.573Z"
       }
     },
-    "solved": 96,
-    "star1": 96,
+    "solved": 97,
+    "star1": 97,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
