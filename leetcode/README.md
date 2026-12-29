@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/srihari2020/DSA/tree/master/LeetCode/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/srihari2020/DSA/tree/master/LeetCode/0263-ugly-number) |
 | [0365-water-and-jug-problem](https://github.com/srihari2020/DSA/tree/master/LeetCode/0365-water-and-jug-problem) |
+| [0441-arranging-coins](https://github.com/srihari2020/DSA/tree/master/LeetCode/0441-arranging-coins) |
 | [0523-continuous-subarray-sum](https://github.com/srihari2020/DSA/tree/master/LeetCode/0523-continuous-subarray-sum) |
 | [4275-traffic-signal-color](https://github.com/srihari2020/DSA/tree/master/LeetCode/4275-traffic-signal-color) |
 ## Two Pointers
@@ -208,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/srihari2020/DSA/tree/master/LeetCode/0035-search-insert-position) |
 | [0209-minimum-size-subarray-sum](https://github.com/srihari2020/DSA/tree/master/LeetCode/0209-minimum-size-subarray-sum) |
 | [0349-intersection-of-two-arrays](https://github.com/srihari2020/DSA/tree/master/LeetCode/0349-intersection-of-two-arrays) |
+| [0441-arranging-coins](https://github.com/srihari2020/DSA/tree/master/LeetCode/0441-arranging-coins) |
 | [0745-find-smallest-letter-greater-than-target](https://github.com/srihari2020/DSA/tree/master/LeetCode/0745-find-smallest-letter-greater-than-target) |
 | [0792-binary-search](https://github.com/srihari2020/DSA/tree/master/LeetCode/0792-binary-search) |
 ## Sliding Window
