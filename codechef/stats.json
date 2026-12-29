@@ -298,6 +298,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "NODIVPA - NODIVPA": {
+        "category": "star1",
+        "date": "2026-12-28T15:19:51.522Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "ODDPWD - Others' Submissions": {
         "category": "star1",
         "date": "2026-12-18T06:40:40.188Z",
@@ -883,18 +892,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "NODIVPA - NODIVPA": {
-        "difficulty": "Beginner",
+      "CONCATPAL - CONCATPAL": {
+        "difficulty": "Difficulty:1520",
         "rating": null,
         "stars": "1★",
-        "tier": "1★ Beginner Level",
+        "tier": "Beginner Level",
         "category": "star1",
-        "displayText": "Beginner",
-        "date": "2026-12-28T15:19:51.522Z"
+        "displayText": "Difficulty:1520",
+        "date": "2026-12-29T05:09:23.758Z"
       }
     },
-    "solved": 99,
-    "star1": 99,
+    "solved": 100,
+    "star1": 100,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
