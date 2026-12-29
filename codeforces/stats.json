@@ -2,11 +2,15 @@
   "codeforces": {
     "expert": 0,
     "master": 0,
-    "newbie": 4,
+    "newbie": 5,
     "shas": {
       "1325_A - EhAb AnD gCd": {
         "category": "newbie",
         "rating": 800
+      },
+      "2301_A - Deletion Game": {
+        "category": "newbie",
+        "rating": "Unrated"
       },
       "2304_A - Tired Knights": {
         "category": "newbie",
@@ -16,12 +20,12 @@
         "category": "newbie",
         "rating": "Unrated"
       },
-      "2301_A - Deletion Game": {
+      "2301_B - Eating Contest": {
         "rating": "Unrated",
         "category": "newbie"
       }
     },
-    "solved": 4,
+    "solved": 5,
     "specialist": 0
   }
 }
