@@ -100,6 +100,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "CONCATPAL - CONCATPAL": {
+        "category": "star1",
+        "date": "2026-12-29T05:09:23.758Z",
+        "difficulty": "Difficulty:1520",
+        "displayText": "Difficulty:1520",
+        "rating": null,
+        "stars": "1★",
+        "tier": "Beginner Level"
+      },
       "COONO - COONO": {
         "category": "star1",
         "date": "2026-12-18T06:45:28.745Z",
@@ -892,18 +901,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "CONCATPAL - CONCATPAL": {
-        "difficulty": "Difficulty:1520",
+      "SHORTYR - SHORTYR": {
+        "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
-        "tier": "Beginner Level",
+        "tier": "1★ Beginner Level",
         "category": "star1",
-        "displayText": "Difficulty:1520",
-        "date": "2026-12-29T05:09:23.758Z"
+        "displayText": "Beginner",
+        "date": "2026-12-30T14:57:49.705Z"
       }
     },
-    "solved": 100,
-    "star1": 100,
+    "solved": 101,
+    "star1": 101,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
