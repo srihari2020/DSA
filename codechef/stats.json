@@ -793,6 +793,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "SHORTYR - SHORTYR": {
+        "category": "star1",
+        "date": "2026-12-30T14:57:49.705Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "SILMED - SILMED": {
         "category": "star1",
         "date": "2026-12-28T14:09:38.894Z",
@@ -901,18 +910,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "SHORTYR - SHORTYR": {
+      "DBLSCAN - DBLSCAN": {
         "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
         "tier": "1★ Beginner Level",
         "category": "star1",
         "displayText": "Beginner",
-        "date": "2026-12-30T14:57:49.705Z"
+        "date": "2026-12-30T14:59:29.039Z"
       }
     },
-    "solved": 101,
-    "star1": 101,
+    "solved": 102,
+    "star1": 102,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
