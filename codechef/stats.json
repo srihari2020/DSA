@@ -1,6 +1,15 @@
 {
   "codechef": {
     "shas": {
+      "ABSTWIN - ABSTWIN": {
+        "category": "star1",
+        "date": "2026-12-30T15:31:10.522Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "AFLMON - AFLMON": {
         "category": "star1",
         "date": "2026-12-18T06:46:20.990Z",
@@ -928,18 +937,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "ABSTWIN - ABSTWIN": {
+      "CARDFLIP - CARDFLIP": {
         "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
         "tier": "1★ Beginner Level",
         "category": "star1",
         "displayText": "Beginner",
-        "date": "2026-12-30T15:31:10.522Z"
+        "date": "2026-12-30T15:41:29.078Z"
       }
     },
-    "solved": 104,
-    "star1": 104,
+    "solved": 105,
+    "star1": 105,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
