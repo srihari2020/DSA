@@ -19,6 +19,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "BONUSQ - BONUSQ": {
+        "category": "star1",
+        "date": "2026-12-30T15:19:57.828Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "BROKENKEYS - BROKENKEYS": {
         "category": "star1",
         "date": "2026-12-23T15:49:44.271Z",
@@ -919,18 +928,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "BONUSQ - BONUSQ": {
+      "ABSTWIN - ABSTWIN": {
         "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
         "tier": "1★ Beginner Level",
         "category": "star1",
         "displayText": "Beginner",
-        "date": "2026-12-30T15:19:57.828Z"
+        "date": "2026-12-30T15:31:10.522Z"
       }
     },
-    "solved": 103,
-    "star1": 103,
+    "solved": 104,
+    "star1": 104,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
