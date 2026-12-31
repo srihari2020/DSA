@@ -229,4 +229,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1137-height-checker](https://github.com/srihari2020/DSA/tree/master/LeetCode/1137-height-checker) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/srihari2020/DSA/tree/master/LeetCode/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
