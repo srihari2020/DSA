@@ -208,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/srihari2020/DSA/tree/master/LeetCode/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/srihari2020/DSA/tree/master/LeetCode/0035-search-insert-position) |
 | [0209-minimum-size-subarray-sum](https://github.com/srihari2020/DSA/tree/master/LeetCode/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/srihari2020/DSA/tree/master/LeetCode/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/srihari2020/DSA/tree/master/LeetCode/0349-intersection-of-two-arrays) |
 | [0441-arranging-coins](https://github.com/srihari2020/DSA/tree/master/LeetCode/0441-arranging-coins) |
 | [0745-find-smallest-letter-greater-than-target](https://github.com/srihari2020/DSA/tree/master/LeetCode/0745-find-smallest-letter-greater-than-target) |
@@ -234,4 +235,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0175-combine-two-tables](https://github.com/srihari2020/DSA/tree/master/LeetCode/0175-combine-two-tables) |
 | [0181-employees-earning-more-than-their-managers](https://github.com/srihari2020/DSA/tree/master/LeetCode/0181-employees-earning-more-than-their-managers) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/srihari2020/DSA/tree/master/LeetCode/0278-first-bad-version) |
 <!---LeetCode Topics End-->
